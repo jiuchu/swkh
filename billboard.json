@@ -5,10 +5,10 @@
  "asof": "2026-12-01",
  "latest": {
   "date": "2026-12-01",
-  "hm": "05:00",
-  "iso": "2026-12-01 05:00 +08",
+  "hm": "05:16",
+  "iso": "2026-12-01 05:16 +08",
   "weekRank": 4,
-  "weekValue": 3616.71,
+  "weekValue": 3616.67,
   "yearRank": null,
   "yearValue": null
  },
@@ -26,27 +26,27 @@
   {
    "rank": 3,
    "title": "嫁金钗",
-   "value": 3636.86
+   "value": 3636.84
   },
   {
    "rank": 4,
    "title": "十万狂花入梦来",
-   "value": 3616.71
+   "value": 3616.67
   },
   {
    "rank": 5,
    "title": "无声的回响",
-   "value": 3607.87
+   "value": 3607.93
   },
   {
    "rank": 6,
    "title": "九门",
-   "value": 3579.27
+   "value": 3579.26
   },
   {
    "rank": 7,
    "title": "早春晴朗",
-   "value": 3578.43
+   "value": 3578.41
   },
   {
    "rank": 8,
@@ -66,12 +66,12 @@
   {
    "rank": 11,
    "title": "长安二十四计",
-   "value": 3556.12
+   "value": 3556.13
   },
   {
    "rank": 12,
    "title": "疾风劲草",
-   "value": 3552.91
+   "value": 3552.92
   },
   {
    "rank": 13,
@@ -81,12 +81,12 @@
   {
    "rank": 14,
    "title": "月鳞绮纪",
-   "value": 3550.59
+   "value": 3550.6
   },
   {
    "rank": 15,
    "title": "当我飞奔向你",
-   "value": 3550.33
+   "value": 3550.34
   },
   {
    "rank": 16,
@@ -96,7 +96,7 @@
   {
    "rank": 17,
    "title": "以法之名",
-   "value": 3537.54
+   "value": 3537.52
   },
   {
    "rank": 18,
@@ -106,7 +106,7 @@
   {
    "rank": 19,
    "title": "一瓯春",
-   "value": 3535.99
+   "value": 3536.01
   },
   {
    "rank": 20,
@@ -143,12 +143,12 @@
   {
    "rank": 6,
    "title": "月鳞绮纪",
-   "value": 4120.93
+   "value": 4120.95
   },
   {
    "rank": 7,
    "title": "谷雨",
-   "value": 3684.6
+   "value": 3684.62
   },
   {
    "rank": 8,
@@ -173,7 +173,7 @@
   {
    "rank": 12,
    "title": "悬案",
-   "value": 3059.41
+   "value": 3059.42
   },
   {
    "rank": 13,
@@ -220,7 +220,7 @@
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 3,
-  "value": 6056,
+  "value": 6055,
   "rows": [
    {
     "rank": 1,
@@ -238,7 +238,7 @@
     "rank": 3,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 6056
+    "value": 6055
    },
    {
     "rank": 4,
@@ -322,13 +322,13 @@
     "rank": 17,
     "title": "难哄",
     "showId": "aefa5bc564b44f50ae4d",
-    "value": 2524
+    "value": 2523
    },
    {
     "rank": 18,
     "title": "入青云",
     "showId": "eebf9d35cee944709b30",
-    "value": 2454
+    "value": 2462
    },
    {
     "rank": 19,
@@ -340,10 +340,10 @@
     "rank": 20,
     "title": "月鳞绮纪",
     "showId": "ccdb02ca7e5249ccbb3e",
-    "value": 2377
+    "value": 2375
    }
   ],
-  "lastRun": "2026-11-30T21:00:30.790Z"
+  "lastRun": "2026-11-30T21:16:08.609Z"
  },
  "samples": [
   {
@@ -6689,9 +6689,17 @@
    "weekValue": 3616.71,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-01",
+   "hm": "05:16",
+   "weekRank": 4,
+   "weekValue": 3616.67,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-11-30T21:00:30.790Z",
- "lastRun": "2026-11-30T21:00:30.790Z",
+ "fetchedAt": "2026-11-30T21:16:08.609Z",
+ "lastRun": "2026-11-30T21:16:08.609Z",
  "count": 20
 }
