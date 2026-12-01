@@ -5,8 +5,8 @@
  "asof": "2026-12-02",
  "latest": {
   "date": "2026-12-02",
-  "hm": "05:30",
-  "iso": "2026-12-02 05:30 +08",
+  "hm": "06:00",
+  "iso": "2026-12-02 06:00 +08",
   "weekRank": 4,
   "weekValue": 3611.39,
   "yearRank": null,
@@ -16,7 +16,7 @@
   {
    "rank": 1,
    "title": "谷雨",
-   "value": 3744.08
+   "value": 3744.54
   },
   {
    "rank": 2,
@@ -26,7 +26,7 @@
   {
    "rank": 3,
    "title": "嫁金钗",
-   "value": 3638.89
+   "value": 3638.8
   },
   {
    "rank": 4,
@@ -56,7 +56,7 @@
   {
    "rank": 9,
    "title": "难哄",
-   "value": 3568.92
+   "value": 3568.93
   },
   {
    "rank": 10,
@@ -66,7 +66,7 @@
   {
    "rank": 11,
    "title": "疾风劲草",
-   "value": 3566.01
+   "value": 3566.03
   },
   {
    "rank": 12,
@@ -76,7 +76,7 @@
   {
    "rank": 13,
    "title": "长安二十四计",
-   "value": 3560.11
+   "value": 3560.12
   },
   {
    "rank": 14,
@@ -96,7 +96,7 @@
   {
    "rank": 17,
    "title": "鉴定",
-   "value": 3546.74
+   "value": 3546.75
   },
   {
    "rank": 18,
@@ -106,7 +106,7 @@
   {
    "rank": 19,
    "title": "乡村爱情18",
-   "value": 3542
+   "value": 3542.04
   },
   {
    "rank": 20,
@@ -148,7 +148,7 @@
   {
    "rank": 7,
    "title": "谷雨",
-   "value": 3696.82
+   "value": 3696.89
   },
   {
    "rank": 8,
@@ -226,7 +226,7 @@
     "rank": 1,
     "title": "不为人知的故事",
     "showId": "aaffbeaeb4aa4a5795a0",
-    "value": 6392
+    "value": 6391
    },
    {
     "rank": 2,
@@ -244,7 +244,7 @@
     "rank": 4,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 5354
+    "value": 5353
    },
    {
     "rank": 5,
@@ -310,7 +310,7 @@
     "rank": 15,
     "title": "暗河传",
     "showId": "ecda347687c4441cb2f3",
-    "value": 2614
+    "value": 2613
    },
    {
     "rank": 16,
@@ -322,7 +322,7 @@
     "rank": 17,
     "title": "难哄",
     "showId": "aefa5bc564b44f50ae4d",
-    "value": 2499
+    "value": 2498
    },
    {
     "rank": 18,
@@ -343,7 +343,7 @@
     "value": 2301
    }
   ],
-  "lastRun": "2026-12-01T21:30:28.722Z"
+  "lastRun": "2026-12-01T22:00:30.913Z"
  },
  "samples": [
   {
@@ -7097,9 +7097,17 @@
    "weekValue": 3611.39,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-02",
+   "hm": "06:00",
+   "weekRank": 4,
+   "weekValue": 3611.39,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-01T21:30:28.722Z",
- "lastRun": "2026-12-01T21:30:28.722Z",
+ "lastRun": "2026-12-01T22:00:30.913Z",
  "count": 20
 }
