@@ -238,7 +238,7 @@
    "svipTo": null,
    "vipFrom": null,
    "vipTo": null,
-   "current": true,
+   "current": false,
    "iso": "2026-12-03"
   },
   {
@@ -250,7 +250,7 @@
    "svipTo": null,
    "vipFrom": null,
    "vipTo": null,
-   "current": false,
+   "current": true,
    "iso": "2026-12-04"
   },
   {
@@ -302,5 +302,5 @@
    "iso": "2026-12-08"
   }
  ],
- "lastRun": "2026-12-03T15:30:27.931Z"
+ "lastRun": "2026-12-03T21:00:33.101Z"
 }
