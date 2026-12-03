@@ -5,10 +5,10 @@
  "asof": "2026-12-04",
  "latest": {
   "date": "2026-12-04",
-  "hm": "00:00",
-  "iso": "2026-12-04 00:00 +08",
+  "hm": "00:30",
+  "iso": "2026-12-04 00:30 +08",
   "weekRank": 4,
-  "weekValue": 3621.94,
+  "weekValue": 3615.61,
   "yearRank": null,
   "yearValue": null
  },
@@ -16,109 +16,109 @@
   {
    "rank": 1,
    "title": "谷雨",
-   "value": 3765.48
+   "value": 3721.28
   },
   {
    "rank": 2,
    "title": "不为人知的故事",
-   "value": 3707.51
+   "value": 3689.53
   },
   {
    "rank": 3,
    "title": "嫁金钗",
-   "value": 3657.3
+   "value": 3636.07
   },
   {
    "rank": 4,
    "title": "十万狂花入梦来",
-   "value": 3621.94
+   "value": 3615.61
   },
   {
    "rank": 5,
    "title": "无声的回响",
-   "value": 3613.35
+   "value": 3603.19
   },
   {
    "rank": 6,
-   "title": "早春晴朗",
-   "value": 3582.3
+   "title": "疾风劲草",
+   "value": 3578.22
   },
   {
    "rank": 7,
-   "title": "疾风劲草",
-   "value": 3578.07
+   "title": "九门",
+   "value": 3578.12
   },
   {
    "rank": 8,
-   "title": "九门",
-   "value": 3574.86
+   "title": "早春晴朗",
+   "value": 3577.79
   },
   {
    "rank": 9,
    "title": "难哄",
-   "value": 3571.28
+   "value": 3569.6
   },
   {
    "rank": 10,
    "title": "冬城猎凶",
-   "value": 3571.02
+   "value": 3569.59
   },
   {
    "rank": 11,
-   "title": "无可替代",
-   "value": 3569.52
+   "title": "第五名发家",
+   "value": 3569.05
   },
   {
    "rank": 12,
-   "title": "第五名发家",
-   "value": 3568.96
+   "title": "无可替代",
+   "value": 3567.77
   },
   {
    "rank": 13,
    "title": "长安二十四计",
-   "value": 3566.53
+   "value": 3563.95
   },
   {
    "rank": 14,
    "title": "月鳞绮纪",
-   "value": 3561.41
+   "value": 3554.92
   },
   {
    "rank": 15,
-   "title": "当我飞奔向你",
-   "value": 3559.45
+   "title": "山河月明",
+   "value": 3554.43
   },
   {
    "rank": 16,
-   "title": "山河月明",
-   "value": 3558.55
+   "title": "当我飞奔向你",
+   "value": 3553.09
   },
   {
    "rank": 17,
    "title": "藏海传",
-   "value": 3557.93
+   "value": 3550.22
   },
   {
    "rank": 18,
    "title": "乡村爱情18",
-   "value": 3555.27
+   "value": 3548.9
   },
   {
    "rank": 19,
-   "title": "大厨小婿",
-   "value": 3550.83
+   "title": "以法之名",
+   "value": 3541.92
   },
   {
    "rank": 20,
-   "title": "以法之名",
-   "value": 3550.38
+   "title": "大厨小婿",
+   "value": 3539.27
   }
  ],
  "topYear": [
   {
    "rank": 1,
    "title": "嫁金钗",
-   "value": 5226.34
+   "value": 5226.38
   },
   {
    "rank": 2,
@@ -143,12 +143,12 @@
   {
    "rank": 6,
    "title": "月鳞绮纪",
-   "value": 4123.58
+   "value": 4123.59
   },
   {
    "rank": 7,
    "title": "谷雨",
-   "value": 3725.96
+   "value": 3726.18
   },
   {
    "rank": 8,
@@ -168,12 +168,12 @@
   {
    "rank": 11,
    "title": "黑夜告白",
-   "value": 3081.1
+   "value": 3081.11
   },
   {
    "rank": 12,
    "title": "悬案",
-   "value": 3060.94
+   "value": 3060.95
   },
   {
    "rank": 13,
@@ -213,44 +213,44 @@
   {
    "rank": 20,
    "title": "冬城猎凶",
-   "value": 2764.13
+   "value": 2764.14
   }
  ],
  "youkuHeat": {
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 3,
-  "value": 5735,
+  "value": 5729,
   "rows": [
    {
     "rank": 1,
     "title": "不为人知的故事",
     "showId": "aaffbeaeb4aa4a5795a0",
-    "value": 6390
+    "value": 6389
    },
    {
     "rank": 2,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 6196
+    "value": 6192
    },
    {
     "rank": 3,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 5735
+    "value": 5729
    },
    {
     "rank": 4,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 5066
+    "value": 5064
    },
    {
     "rank": 5,
     "title": "嫁金钗",
     "showId": "bcaa87c7834c46f99e7b",
-    "value": 5020
+    "value": 5019
    },
    {
     "rank": 6,
@@ -262,49 +262,49 @@
     "rank": 7,
     "title": "知否知否应是绿肥红瘦 TV版",
     "showId": "66efbfbd65efbfbd3919",
-    "value": 3295
+    "value": 3289
    },
    {
     "rank": 8,
     "title": "冬城猎凶",
     "showId": "fbce5730cdd944c08536",
-    "value": 3158
+    "value": 3154
    },
    {
     "rank": 9,
     "title": "大明风华 TV版",
     "showId": "3d167d3aefbfbd1f11ef",
-    "value": 3125
+    "value": 3132
    },
    {
     "rank": 10,
     "title": "九门",
     "showId": "dafb6cc804ca4fedb40b",
-    "value": 2942
+    "value": 2952
    },
    {
     "rank": 11,
     "title": "以法之名",
     "showId": "cbff0b0703e54d659628",
-    "value": 2826
+    "value": 2828
    },
    {
     "rank": 12,
     "title": "第五名发家",
     "showId": "fbafedb555494dd68c06",
-    "value": 2782
+    "value": 2784
    },
    {
     "rank": 13,
     "title": "无可替代",
     "showId": "cecc549f56364534bebf",
-    "value": 2760
+    "value": 2759
    },
    {
     "rank": 14,
     "title": "悬案",
     "showId": "acbefaed57994c07b881",
-    "value": 2625
+    "value": 2628
    },
    {
     "rank": 15,
@@ -316,34 +316,34 @@
     "rank": 16,
     "title": "西游记",
     "showId": "cbffe9d2962411de83b1",
-    "value": 2534
+    "value": 2533
    },
    {
     "rank": 17,
     "title": "难哄",
     "showId": "aefa5bc564b44f50ae4d",
-    "value": 2532
+    "value": 2530
    },
    {
     "rank": 18,
     "title": "人民的名义 TV版",
     "showId": "da58c2950acb11e6bdbb",
-    "value": 2384
+    "value": 2383
    },
    {
     "rank": 19,
-    "title": "翘楚",
-    "showId": "ffefdd76a5b344e0a48b",
-    "value": 2340
+    "title": "入青云",
+    "showId": "eebf9d35cee944709b30",
+    "value": 2333
    },
    {
     "rank": 20,
-    "title": "入青云",
-    "showId": "eebf9d35cee944709b30",
-    "value": 2329
+    "title": "翘楚",
+    "showId": "ffefdd76a5b344e0a48b",
+    "value": 2296
    }
   ],
-  "lastRun": "2026-12-03T16:00:32.652Z"
+  "lastRun": "2026-12-03T16:30:39.428Z"
  },
  "samples": [
   {
@@ -7785,9 +7785,17 @@
    "weekValue": 3621.94,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-04",
+   "hm": "00:30",
+   "weekRank": 4,
+   "weekValue": 3615.61,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-03T16:00:32.652Z",
- "lastRun": "2026-12-03T16:00:32.652Z",
+ "fetchedAt": "2026-12-03T16:30:39.428Z",
+ "lastRun": "2026-12-03T16:30:39.428Z",
  "count": 20
 }
