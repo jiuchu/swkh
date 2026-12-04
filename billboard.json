@@ -5,10 +5,10 @@
  "asof": "2026-12-05",
  "latest": {
   "date": "2026-12-05",
-  "hm": "02:30",
-  "iso": "2026-12-05 02:30 +08",
+  "hm": "03:00",
+  "iso": "2026-12-05 03:00 +08",
   "weekRank": 4,
-  "weekValue": 3610.92,
+  "weekValue": 3611.19,
   "yearRank": null,
   "yearValue": null
  },
@@ -16,27 +16,27 @@
   {
    "rank": 1,
    "title": "谷雨",
-   "value": 3701.92
+   "value": 3701.52
   },
   {
    "rank": 2,
    "title": "不为人知的故事",
-   "value": 3693.24
+   "value": 3693.12
   },
   {
    "rank": 3,
    "title": "嫁金钗",
-   "value": 3635.46
+   "value": 3635.22
   },
   {
    "rank": 4,
    "title": "十万狂花入梦来",
-   "value": 3610.92
+   "value": 3611.19
   },
   {
    "rank": 5,
    "title": "无声的回响",
-   "value": 3605.02
+   "value": 3605.05
   },
   {
    "rank": 6,
@@ -46,72 +46,72 @@
   {
    "rank": 7,
    "title": "九门",
-   "value": 3578.7
+   "value": 3578.67
   },
   {
    "rank": 8,
    "title": "早春晴朗",
-   "value": 3578.5
+   "value": 3578.46
   },
   {
    "rank": 9,
    "title": "第五名发家",
-   "value": 3570.41
+   "value": 3570.42
   },
   {
    "rank": 10,
    "title": "难哄",
-   "value": 3569.91
+   "value": 3569.92
   },
   {
    "rank": 11,
    "title": "冬城猎凶",
-   "value": 3569.66
+   "value": 3569.67
   },
   {
    "rank": 12,
    "title": "无可替代",
-   "value": 3567.94
+   "value": 3567.95
   },
   {
    "rank": 13,
    "title": "长安二十四计",
-   "value": 3565.93
+   "value": 3565.94
   },
   {
    "rank": 14,
    "title": "山河月明",
-   "value": 3559.93
+   "value": 3560
   },
   {
    "rank": 15,
    "title": "月鳞绮纪",
-   "value": 3556.45
+   "value": 3556.52
   },
   {
    "rank": 16,
    "title": "当我飞奔向你",
-   "value": 3552.11
+   "value": 3552.15
   },
   {
    "rank": 17,
    "title": "乡村爱情18",
-   "value": 3551.94
+   "value": 3551.97
   },
   {
    "rank": 18,
    "title": "藏海传",
-   "value": 3550.49
+   "value": 3550.52
   },
   {
    "rank": 19,
    "title": "沉香如屑·沉香重华",
-   "value": 3543.36
+   "value": 3543.37
   },
   {
    "rank": 20,
    "title": "翘楚",
-   "value": 3539.21
+   "value": 3539.27
   }
  ],
  "topYear": [
@@ -148,7 +148,7 @@
   {
    "rank": 7,
    "title": "谷雨",
-   "value": 3749.75
+   "value": 3749.83
   },
   {
    "rank": 8,
@@ -168,7 +168,7 @@
   {
    "rank": 11,
    "title": "黑夜告白",
-   "value": 3081.24
+   "value": 3081.25
   },
   {
    "rank": 12,
@@ -232,7 +232,7 @@
     "rank": 2,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 6074
+    "value": 6072
    },
    {
     "rank": 3,
@@ -244,13 +244,13 @@
     "rank": 4,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 5124
+    "value": 5127
    },
    {
     "rank": 5,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 5078
+    "value": 5077
    },
    {
     "rank": 6,
@@ -262,7 +262,7 @@
     "rank": 7,
     "title": "早春晴朗",
     "showId": "ffefaad54c434973b4d6",
-    "value": 4138
+    "value": 4139
    },
    {
     "rank": 8,
@@ -280,7 +280,7 @@
     "rank": 10,
     "title": "冬城猎凶",
     "showId": "fbce5730cdd944c08536",
-    "value": 3137
+    "value": 3139
    },
    {
     "rank": 11,
@@ -292,13 +292,13 @@
     "rank": 12,
     "title": "以法之名",
     "showId": "cbff0b0703e54d659628",
-    "value": 2801
+    "value": 2802
    },
    {
     "rank": 13,
     "title": "无可替代",
     "showId": "cecc549f56364534bebf",
-    "value": 2755
+    "value": 2756
    },
    {
     "rank": 14,
@@ -334,16 +334,16 @@
     "rank": 19,
     "title": "翘楚",
     "showId": "ffefdd76a5b344e0a48b",
-    "value": 2435
+    "value": 2436
    },
    {
     "rank": 20,
-    "title": "人民的名义 TV版",
-    "showId": "da58c2950acb11e6bdbb",
+    "title": "入青云",
+    "showId": "eebf9d35cee944709b30",
     "value": 2368
    }
   ],
-  "lastRun": "2026-12-04T18:30:39.193Z"
+  "lastRun": "2026-12-04T19:00:32.802Z"
  },
  "samples": [
   {
@@ -8225,9 +8225,17 @@
    "weekValue": 3610.92,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-05",
+   "hm": "03:00",
+   "weekRank": 4,
+   "weekValue": 3611.19,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-04T18:30:39.193Z",
- "lastRun": "2026-12-04T18:30:39.193Z",
+ "fetchedAt": "2026-12-04T19:00:32.802Z",
+ "lastRun": "2026-12-04T19:00:32.802Z",
  "count": 20
 }
