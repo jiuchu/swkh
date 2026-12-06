@@ -5,10 +5,10 @@
  "asof": "2026-12-07",
  "latest": {
   "date": "2026-12-07",
-  "hm": "04:30",
-  "iso": "2026-12-07 04:30 +08",
+  "hm": "04:53",
+  "iso": "2026-12-07 04:53 +08",
   "weekRank": 5,
-  "weekValue": 3604.03,
+  "weekValue": 3604.07,
   "yearRank": null,
   "yearValue": null
  },
@@ -16,32 +16,32 @@
   {
    "rank": 1,
    "title": "疾风劲草",
-   "value": 3734.5
+   "value": 3734.78
   },
   {
    "rank": 2,
    "title": "不为人知的故事",
-   "value": 3691.61
+   "value": 3691.57
   },
   {
    "rank": 3,
    "title": "谷雨",
-   "value": 3683.2
+   "value": 3683.06
   },
   {
    "rank": 4,
    "title": "嫁金钗",
-   "value": 3636.9
+   "value": 3636.87
   },
   {
    "rank": 5,
    "title": "十万狂花入梦来",
-   "value": 3604.03
+   "value": 3604.07
   },
   {
    "rank": 6,
    "title": "无声的回响",
-   "value": 3598.53
+   "value": 3598.6
   },
   {
    "rank": 7,
@@ -51,7 +51,7 @@
   {
    "rank": 8,
    "title": "第五名发家",
-   "value": 3574.94
+   "value": 3574.95
   },
   {
    "rank": 9,
@@ -81,17 +81,17 @@
   {
    "rank": 14,
    "title": "山河月明",
-   "value": 3565.55
+   "value": 3565.56
   },
   {
    "rank": 15,
    "title": "月鳞绮纪",
-   "value": 3562.12
+   "value": 3562.11
   },
   {
    "rank": 16,
    "title": "当我飞奔向你",
-   "value": 3557.97
+   "value": 3557.98
   },
   {
    "rank": 17,
@@ -106,19 +106,19 @@
   {
    "rank": 19,
    "title": "藏海传",
-   "value": 3555.22
+   "value": 3555.23
   },
   {
    "rank": 20,
    "title": "翘楚",
-   "value": 3541.1
+   "value": 3541.09
   }
  ],
  "topYear": [
   {
    "rank": 1,
    "title": "嫁金钗",
-   "value": 5232.6
+   "value": 5232.62
   },
   {
    "rank": 2,
@@ -148,7 +148,7 @@
   {
    "rank": 7,
    "title": "谷雨",
-   "value": 3771.23
+   "value": 3771.27
   },
   {
    "rank": 8,
@@ -226,7 +226,7 @@
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 8092
+    "value": 8093
    },
    {
     "rank": 2,
@@ -238,7 +238,7 @@
     "rank": 3,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 5871
+    "value": 5872
    },
    {
     "rank": 4,
@@ -298,7 +298,7 @@
     "rank": 13,
     "title": "以法之名",
     "showId": "cbff0b0703e54d659628",
-    "value": 2775
+    "value": 2779
    },
    {
     "rank": 14,
@@ -328,13 +328,13 @@
     "rank": 18,
     "title": "入青云",
     "showId": "eebf9d35cee944709b30",
-    "value": 2526
+    "value": 2527
    },
    {
     "rank": 19,
     "title": "月鳞绮纪",
     "showId": "ccdb02ca7e5249ccbb3e",
-    "value": 2463
+    "value": 2462
    },
    {
     "rank": 20,
@@ -343,17 +343,9 @@
     "value": 2438
    }
   ],
-  "lastRun": "2026-12-06T20:30:26.119Z"
+  "lastRun": "2026-12-06T20:53:26.475Z"
  },
  "samples": [
-  {
-   "date": "2026-11-17",
-   "hm": "10:00",
-   "weekRank": 3,
-   "weekValue": 3617.99,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-17",
    "hm": "10:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3604.03,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-07",
+   "hm": "04:53",
+   "weekRank": 5,
+   "weekValue": 3604.07,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-06T20:30:26.119Z",
- "lastRun": "2026-12-06T20:30:26.119Z",
+ "fetchedAt": "2026-12-06T20:53:26.475Z",
+ "lastRun": "2026-12-06T20:53:26.475Z",
  "count": 20
 }
