@@ -5,8 +5,8 @@
  "asof": "2026-12-06",
  "latest": {
   "date": "2026-12-06",
-  "hm": "20:30",
-  "iso": "2026-12-06 20:30 +08",
+  "hm": "20:32",
+  "iso": "2026-12-06 20:32 +08",
   "weekRank": 5,
   "weekValue": 3612.04,
   "yearRank": null,
@@ -328,7 +328,7 @@
     "rank": 18,
     "title": "入青云",
     "showId": "eebf9d35cee944709b30",
-    "value": 2495
+    "value": 2496
    },
    {
     "rank": 19,
@@ -343,17 +343,9 @@
     "value": 2426
    }
   ],
-  "lastRun": "2026-12-06T12:30:25.007Z"
+  "lastRun": "2026-12-06T12:32:22.430Z"
  },
  "samples": [
-  {
-   "date": "2026-11-17",
-   "hm": "01:30",
-   "weekRank": 3,
-   "weekValue": 3617.99,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-17",
    "hm": "02:00",
@@ -8345,9 +8337,17 @@
    "weekValue": 3612.04,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-06",
+   "hm": "20:32",
+   "weekRank": 5,
+   "weekValue": 3612.04,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-06T12:30:25.007Z",
- "lastRun": "2026-12-06T12:30:25.007Z",
+ "lastRun": "2026-12-06T12:32:22.430Z",
  "count": 20
 }
