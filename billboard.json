@@ -5,10 +5,10 @@
  "asof": "2026-12-07",
  "latest": {
   "date": "2026-12-07",
-  "hm": "06:30",
-  "iso": "2026-12-07 06:30 +08",
+  "hm": "07:00",
+  "iso": "2026-12-07 07:00 +08",
   "weekRank": 5,
-  "weekValue": 3604.3,
+  "weekValue": 3604.33,
   "yearRank": null,
   "yearValue": null
  },
@@ -16,47 +16,47 @@
   {
    "rank": 1,
    "title": "疾风劲草",
-   "value": 3735.74
+   "value": 3735.9
   },
   {
    "rank": 2,
    "title": "不为人知的故事",
-   "value": 3691.15
+   "value": 3691.06
   },
   {
    "rank": 3,
    "title": "谷雨",
-   "value": 3682.58
+   "value": 3682.51
   },
   {
    "rank": 4,
    "title": "嫁金钗",
-   "value": 3636.65
+   "value": 3636.6
   },
   {
    "rank": 5,
    "title": "十万狂花入梦来",
-   "value": 3604.3
+   "value": 3604.33
   },
   {
    "rank": 6,
    "title": "无声的回响",
-   "value": 3598.7
+   "value": 3598.71
   },
   {
    "rank": 7,
    "title": "早春晴朗",
-   "value": 3577.85
+   "value": 3577.84
   },
   {
    "rank": 8,
    "title": "第五名发家",
-   "value": 3574.97
+   "value": 3574.98
   },
   {
    "rank": 9,
    "title": "九门",
-   "value": 3574.9
+   "value": 3574.89
   },
   {
    "rank": 10,
@@ -91,7 +91,7 @@
   {
    "rank": 16,
    "title": "乡村爱情18",
-   "value": 3558.01
+   "value": 3558.02
   },
   {
    "rank": 17,
@@ -118,7 +118,7 @@
   {
    "rank": 1,
    "title": "嫁金钗",
-   "value": 5232.63
+   "value": 5232.64
   },
   {
    "rank": 2,
@@ -148,7 +148,7 @@
   {
    "rank": 7,
    "title": "谷雨",
-   "value": 3771.39
+   "value": 3771.41
   },
   {
    "rank": 8,
@@ -226,7 +226,7 @@
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 8099
+    "value": 8102
    },
    {
     "rank": 2,
@@ -238,7 +238,7 @@
     "rank": 3,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 5871
+    "value": 5870
    },
    {
     "rank": 4,
@@ -286,7 +286,7 @@
     "rank": 11,
     "title": "九门",
     "showId": "dafb6cc804ca4fedb40b",
-    "value": 3130
+    "value": 3131
    },
    {
     "rank": 12,
@@ -328,7 +328,7 @@
     "rank": 18,
     "title": "入青云",
     "showId": "eebf9d35cee944709b30",
-    "value": 2528
+    "value": 2537
    },
    {
     "rank": 19,
@@ -343,17 +343,9 @@
     "value": 2439
    }
   ],
-  "lastRun": "2026-12-06T22:30:29.021Z"
+  "lastRun": "2026-12-06T23:00:27.870Z"
  },
  "samples": [
-  {
-   "date": "2026-11-17",
-   "hm": "12:30",
-   "weekRank": 3,
-   "weekValue": 3622.63,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-17",
    "hm": "13:00",
@@ -8345,9 +8337,17 @@
    "weekValue": 3604.3,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-07",
+   "hm": "07:00",
+   "weekRank": 5,
+   "weekValue": 3604.33,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-06T22:30:29.021Z",
- "lastRun": "2026-12-06T22:30:29.021Z",
+ "fetchedAt": "2026-12-06T23:00:27.870Z",
+ "lastRun": "2026-12-06T23:00:27.870Z",
  "count": 20
 }
