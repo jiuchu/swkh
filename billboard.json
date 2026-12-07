@@ -5,8 +5,8 @@
  "asof": "2026-12-07",
  "latest": {
   "date": "2026-12-07",
-  "hm": "10:27",
-  "iso": "2026-12-07 10:27 +08",
+  "hm": "10:30",
+  "iso": "2026-12-07 10:30 +08",
   "weekRank": 5,
   "weekValue": 3607.46,
   "yearRank": null,
@@ -238,7 +238,7 @@
     "rank": 3,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 5862
+    "value": 5861
    },
    {
     "rank": 4,
@@ -256,7 +256,7 @@
     "rank": 6,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 4847
+    "value": 4845
    },
    {
     "rank": 7,
@@ -274,7 +274,7 @@
     "rank": 9,
     "title": "大明风华 TV版",
     "showId": "3d167d3aefbfbd1f11ef",
-    "value": 3193
+    "value": 3192
    },
    {
     "rank": 10,
@@ -340,20 +340,12 @@
     "rank": 20,
     "title": "第五名发家",
     "showId": "fbafedb555494dd68c06",
-    "value": 2430
+    "value": 2429
    }
   ],
-  "lastRun": "2026-12-07T02:27:24.626Z"
+  "lastRun": "2026-12-07T02:30:31.120Z"
  },
  "samples": [
-  {
-   "date": "2026-11-17",
-   "hm": "16:26",
-   "weekRank": 3,
-   "weekValue": 3627.55,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-17",
    "hm": "16:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3607.46,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-07",
+   "hm": "10:30",
+   "weekRank": 5,
+   "weekValue": 3607.46,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-07T02:27:24.626Z",
- "lastRun": "2026-12-07T02:27:24.626Z",
+ "lastRun": "2026-12-07T02:30:31.120Z",
  "count": 20
 }
