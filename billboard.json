@@ -5,8 +5,8 @@
  "asof": "2026-12-07",
  "latest": {
   "date": "2026-12-07",
-  "hm": "20:00",
-  "iso": "2026-12-07 20:00 +08",
+  "hm": "20:01",
+  "iso": "2026-12-07 20:01 +08",
   "weekRank": 5,
   "weekValue": 3609.45,
   "yearRank": null,
@@ -340,20 +340,12 @@
     "rank": 20,
     "title": "第五名发家",
     "showId": "fbafedb555494dd68c06",
-    "value": 2435
+    "value": 2436
    }
   ],
-  "lastRun": "2026-12-07T12:00:32.901Z"
+  "lastRun": "2026-12-07T12:01:33.424Z"
  },
  "samples": [
-  {
-   "date": "2026-11-18",
-   "hm": "01:51",
-   "weekRank": 3,
-   "weekValue": 3638.19,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-18",
    "hm": "02:00",
@@ -8345,9 +8337,17 @@
    "weekValue": 3609.45,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-07",
+   "hm": "20:01",
+   "weekRank": 5,
+   "weekValue": 3609.45,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-07T12:00:32.901Z",
- "lastRun": "2026-12-07T12:00:32.901Z",
+ "lastRun": "2026-12-07T12:01:33.424Z",
  "count": 20
 }
