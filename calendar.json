@@ -296,9 +296,9 @@
    "svipTo": null,
    "vipFrom": 30,
    "vipTo": 30,
-   "current": true,
+   "current": false,
    "iso": "2026-12-08"
   }
  ],
- "lastRun": "2026-12-08T12:30:21.035Z"
+ "lastRun": "2026-12-08T17:30:22.000Z"
 }
