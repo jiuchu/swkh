@@ -4,13 +4,11 @@
  "showId": "adcf514e1f7b412a91e3",
  "videoId": "XNjU5MDUwOTcyMA==",
  "subtitle": "不问仙人妖魔情深皆痴狂",
- "episodeLast": 29,
+ "episodeLast": 30,
  "episodeTotal": 30,
  "releaseTime": "2026-11-15 12:00:00",
- "packageType": [
-  "svip_ahead"
- ],
- "completed": false,
+ "packageType": [],
+ "completed": true,
  "note": "更新时间可能发生临时调整，请以实际播出为准",
  "rows": [
   {
@@ -302,5 +300,5 @@
    "iso": "2026-12-08"
   }
  ],
- "lastRun": "2026-12-08T01:30:21.461Z"
+ "lastRun": "2026-12-08T07:00:35.946Z"
 }
