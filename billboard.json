@@ -5,10 +5,10 @@
  "asof": "2026-12-09",
  "latest": {
   "date": "2026-12-09",
-  "hm": "03:30",
-  "iso": "2026-12-09 03:30 +08",
+  "hm": "04:00",
+  "iso": "2026-12-09 04:00 +08",
   "weekRank": 5,
-  "weekValue": 3598.24,
+  "weekValue": 3598.15,
   "yearRank": null,
   "yearValue": null
  },
@@ -21,22 +21,22 @@
   {
    "rank": 2,
    "title": "不为人知的故事",
-   "value": 3665.36
+   "value": 3665.47
   },
   {
    "rank": 3,
    "title": "谷雨",
-   "value": 3648.33
+   "value": 3648.27
   },
   {
    "rank": 4,
    "title": "嫁金钗",
-   "value": 3622.96
+   "value": 3623.12
   },
   {
    "rank": 5,
    "title": "十万狂花入梦来",
-   "value": 3598.24
+   "value": 3598.15
   },
   {
    "rank": 6,
@@ -46,7 +46,7 @@
   {
    "rank": 7,
    "title": "早春晴朗",
-   "value": 3580.03
+   "value": 3579.99
   },
   {
    "rank": 8,
@@ -71,7 +71,7 @@
   {
    "rank": 12,
    "title": "无可替代",
-   "value": 3566.97
+   "value": 3566.98
   },
   {
    "rank": 13,
@@ -81,22 +81,22 @@
   {
    "rank": 14,
    "title": "第五名发家",
-   "value": 3563.58
+   "value": 3563.6
   },
   {
    "rank": 15,
    "title": "月鳞绮纪",
-   "value": 3561.25
+   "value": 3561.26
   },
   {
    "rank": 16,
    "title": "沉香如屑·沉香重华",
-   "value": 3558.43
+   "value": 3558.45
   },
   {
    "rank": 17,
    "title": "乡村爱情18",
-   "value": 3555.37
+   "value": 3555.39
   },
   {
    "rank": 18,
@@ -106,12 +106,12 @@
   {
    "rank": 19,
    "title": "藏海传",
-   "value": 3553.91
+   "value": 3553.93
   },
   {
    "rank": 20,
    "title": "以法之名",
-   "value": 3547.2
+   "value": 3547.22
   }
  ],
  "topYear": [
@@ -148,12 +148,12 @@
   {
    "rank": 7,
    "title": "谷雨",
-   "value": 3788.6
+   "value": 3788.61
   },
   {
    "rank": 8,
    "title": "翘楚",
-   "value": 3672.32
+   "value": 3672.33
   },
   {
    "rank": 9,
@@ -208,7 +208,7 @@
   {
    "rank": 19,
    "title": "入青云",
-   "value": 2777.74
+   "value": 2777.75
   },
   {
    "rank": 20,
@@ -220,13 +220,13 @@
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 4,
-  "value": 5349,
+  "value": 5348,
   "rows": [
    {
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 8306
+    "value": 8318
    },
    {
     "rank": 2,
@@ -238,25 +238,25 @@
     "rank": 3,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 5661
+    "value": 5660
    },
    {
     "rank": 4,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 5349
+    "value": 5348
    },
    {
     "rank": 5,
     "title": "嫁金钗",
     "showId": "bcaa87c7834c46f99e7b",
-    "value": 4833
+    "value": 4832
    },
    {
     "rank": 6,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 4330
+    "value": 4331
    },
    {
     "rank": 7,
@@ -268,7 +268,7 @@
     "rank": 8,
     "title": "知否知否应是绿肥红瘦 TV版",
     "showId": "66efbfbd65efbfbd3919",
-    "value": 3325
+    "value": 3326
    },
    {
     "rank": 9,
@@ -286,7 +286,7 @@
     "rank": 11,
     "title": "九门",
     "showId": "dafb6cc804ca4fedb40b",
-    "value": 3050
+    "value": 3049
    },
    {
     "rank": 12,
@@ -310,13 +310,13 @@
     "rank": 15,
     "title": "无可替代",
     "showId": "cecc549f56364534bebf",
-    "value": 2652
+    "value": 2651
    },
    {
     "rank": 16,
     "title": "大明王朝1566",
     "showId": "cbff9f40962411de83b1",
-    "value": 2643
+    "value": 2645
    },
    {
     "rank": 17,
@@ -343,17 +343,9 @@
     "value": 2339
    }
   ],
-  "lastRun": "2026-12-08T19:30:40.577Z"
+  "lastRun": "2026-12-08T20:00:31.264Z"
  },
  "samples": [
-  {
-   "date": "2026-11-19",
-   "hm": "08:00",
-   "weekRank": 3,
-   "weekValue": 3660.74,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-19",
    "hm": "08:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3598.24,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-09",
+   "hm": "04:00",
+   "weekRank": 5,
+   "weekValue": 3598.15,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-08T19:30:40.577Z",
- "lastRun": "2026-12-08T19:30:40.577Z",
+ "fetchedAt": "2026-12-08T20:00:31.264Z",
+ "lastRun": "2026-12-08T20:00:31.264Z",
  "count": 20
 }
