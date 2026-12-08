@@ -5,10 +5,10 @@
  "asof": "2026-12-08",
  "latest": {
   "date": "2026-12-08",
-  "hm": "17:30",
-  "iso": "2026-12-08 17:30 +08",
+  "hm": "18:00",
+  "iso": "2026-12-08 18:00 +08",
   "weekRank": 5,
-  "weekValue": 3603.68,
+  "weekValue": 3605.23,
   "yearRank": null,
   "yearValue": null
  },
@@ -21,97 +21,97 @@
   {
    "rank": 2,
    "title": "不为人知的故事",
-   "value": 3679.55
+   "value": 3679.87
   },
   {
    "rank": 3,
    "title": "谷雨",
-   "value": 3666.75
+   "value": 3667.96
   },
   {
    "rank": 4,
    "title": "嫁金钗",
-   "value": 3632.08
+   "value": 3631.43
   },
   {
    "rank": 5,
    "title": "十万狂花入梦来",
-   "value": 3603.68
+   "value": 3605.23
   },
   {
    "rank": 6,
    "title": "无声的回响",
-   "value": 3594.68
+   "value": 3594.13
   },
   {
    "rank": 7,
    "title": "早春晴朗",
-   "value": 3581.7
+   "value": 3582.23
   },
   {
    "rank": 8,
    "title": "九门",
-   "value": 3574.52
+   "value": 3574.56
   },
   {
    "rank": 9,
    "title": "难哄",
-   "value": 3571.6
+   "value": 3571.63
   },
   {
    "rank": 10,
    "title": "冬城猎凶",
-   "value": 3570.77
+   "value": 3570.8
   },
   {
    "rank": 11,
    "title": "长安二十四计",
-   "value": 3569.88
+   "value": 3569.93
   },
   {
    "rank": 12,
    "title": "无可替代",
-   "value": 3568.52
+   "value": 3568.55
   },
   {
    "rank": 13,
    "title": "山河月明",
-   "value": 3566.95
+   "value": 3566.99
   },
   {
    "rank": 14,
    "title": "第五名发家",
-   "value": 3566.12
+   "value": 3566.25
   },
   {
    "rank": 15,
    "title": "月鳞绮纪",
-   "value": 3563.8
+   "value": 3563.93
   },
   {
    "rank": 16,
    "title": "沉香如屑·沉香重华",
-   "value": 3560.61
+   "value": 3560.73
   },
   {
    "rank": 17,
    "title": "乡村爱情18",
-   "value": 3559.59
+   "value": 3559.71
   },
   {
    "rank": 18,
    "title": "当我飞奔向你",
-   "value": 3558.79
+   "value": 3558.89
   },
   {
    "rank": 19,
    "title": "藏海传",
-   "value": 3557.56
+   "value": 3557.76
   },
   {
    "rank": 20,
    "title": "以法之名",
-   "value": 3548.52
+   "value": 3548.79
   }
  ],
  "topYear": [
@@ -123,7 +123,7 @@
   {
    "rank": 2,
    "title": "九门",
-   "value": 5166.08
+   "value": 5166.09
   },
   {
    "rank": 3,
@@ -133,7 +133,7 @@
   {
    "rank": 4,
    "title": "唐宫奇案之青雾风鸣",
-   "value": 4364.76
+   "value": 4364.78
   },
   {
    "rank": 5,
@@ -143,37 +143,37 @@
   {
    "rank": 6,
    "title": "月鳞绮纪",
-   "value": 4127.71
+   "value": 4127.74
   },
   {
    "rank": 7,
    "title": "谷雨",
-   "value": 3787.77
+   "value": 3787.83
   },
   {
    "rank": 8,
    "title": "翘楚",
-   "value": 3671.94
+   "value": 3671.96
   },
   {
    "rank": 9,
    "title": "雨霖铃",
-   "value": 3423.12
+   "value": 3423.13
   },
   {
    "rank": 10,
    "title": "乡村爱情18",
-   "value": 3235.38
+   "value": 3235.39
   },
   {
    "rank": 11,
    "title": "黑夜告白",
-   "value": 3081.59
+   "value": 3081.6
   },
   {
    "rank": 12,
    "title": "悬案",
-   "value": 3063.18
+   "value": 3063.19
   },
   {
    "rank": 13,
@@ -183,12 +183,12 @@
   {
    "rank": 14,
    "title": "无可替代",
-   "value": 3012.64
+   "value": 3012.65
   },
   {
    "rank": 15,
    "title": "千香",
-   "value": 2972.03
+   "value": 2972.04
   },
   {
    "rank": 16,
@@ -208,7 +208,7 @@
   {
    "rank": 19,
    "title": "入青云",
-   "value": 2781.75
+   "value": 2781.76
   },
   {
    "rank": 20,
@@ -220,13 +220,13 @@
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 4,
-  "value": 5379,
+  "value": 5374,
   "rows": [
    {
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 8108
+    "value": 8102
    },
    {
     "rank": 2,
@@ -238,91 +238,91 @@
     "rank": 3,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 5710
+    "value": 5707
    },
    {
     "rank": 4,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 5379
+    "value": 5374
    },
    {
     "rank": 5,
     "title": "嫁金钗",
     "showId": "bcaa87c7834c46f99e7b",
-    "value": 4913
+    "value": 4908
    },
    {
     "rank": 6,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 4479
+    "value": 4470
    },
    {
     "rank": 7,
     "title": "早春晴朗",
     "showId": "ffefaad54c434973b4d6",
-    "value": 4038
+    "value": 4037
    },
    {
     "rank": 8,
     "title": "知否知否应是绿肥红瘦 TV版",
     "showId": "66efbfbd65efbfbd3919",
-    "value": 3332
+    "value": 3327
    },
    {
     "rank": 9,
     "title": "大明风华 TV版",
     "showId": "3d167d3aefbfbd1f11ef",
-    "value": 3177
+    "value": 3174
    },
    {
     "rank": 10,
     "title": "冬城猎凶",
     "showId": "fbce5730cdd944c08536",
-    "value": 3144
+    "value": 3143
    },
    {
     "rank": 11,
     "title": "九门",
     "showId": "dafb6cc804ca4fedb40b",
-    "value": 3080
+    "value": 3077
    },
    {
     "rank": 12,
     "title": "以法之名",
     "showId": "cbff0b0703e54d659628",
-    "value": 2864
+    "value": 2865
    },
    {
     "rank": 13,
     "title": "西游记",
     "showId": "cbffe9d2962411de83b1",
-    "value": 2832
+    "value": 2822
    },
    {
     "rank": 14,
     "title": "无可替代",
     "showId": "cecc549f56364534bebf",
-    "value": 2696
+    "value": 2694
    },
    {
     "rank": 15,
     "title": "难哄",
     "showId": "aefa5bc564b44f50ae4d",
-    "value": 2692
+    "value": 2691
    },
    {
     "rank": 16,
     "title": "悬案",
     "showId": "acbefaed57994c07b881",
-    "value": 2658
+    "value": 2656
    },
    {
     "rank": 17,
     "title": "大明王朝1566",
     "showId": "cbff9f40962411de83b1",
-    "value": 2630
+    "value": 2632
    },
    {
     "rank": 18,
@@ -334,26 +334,18 @@
     "rank": 19,
     "title": "入青云",
     "showId": "eebf9d35cee944709b30",
-    "value": 2458
+    "value": 2456
    },
    {
     "rank": 20,
     "title": "月鳞绮纪",
     "showId": "ccdb02ca7e5249ccbb3e",
-    "value": 2359
+    "value": 2357
    }
   ],
-  "lastRun": "2026-12-08T09:30:38.065Z"
+  "lastRun": "2026-12-08T10:00:28.851Z"
  },
  "samples": [
-  {
-   "date": "2026-11-18",
-   "hm": "22:30",
-   "weekRank": 3,
-   "weekValue": 3656.02,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-18",
    "hm": "23:00",
@@ -8345,9 +8337,17 @@
    "weekValue": 3603.68,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-08",
+   "hm": "18:00",
+   "weekRank": 5,
+   "weekValue": 3605.23,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-08T09:30:38.065Z",
- "lastRun": "2026-12-08T09:30:38.065Z",
+ "fetchedAt": "2026-12-08T10:00:28.851Z",
+ "lastRun": "2026-12-08T10:00:28.851Z",
  "count": 20
 }
