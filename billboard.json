@@ -5,8 +5,8 @@
  "asof": "2026-12-09",
  "latest": {
   "date": "2026-12-09",
-  "hm": "08:00",
-  "iso": "2026-12-09 08:00 +08",
+  "hm": "08:01",
+  "iso": "2026-12-09 08:01 +08",
   "weekRank": 5,
   "weekValue": 3597.47,
   "yearRank": null,
@@ -343,17 +343,9 @@
     "value": 2343
    }
   ],
-  "lastRun": "2026-12-09T00:00:28.056Z"
+  "lastRun": "2026-12-09T00:01:59.977Z"
  },
  "samples": [
-  {
-   "date": "2026-11-19",
-   "hm": "12:28",
-   "weekRank": 3,
-   "weekValue": 3665.46,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-19",
    "hm": "12:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3597.47,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-09",
+   "hm": "08:01",
+   "weekRank": 5,
+   "weekValue": 3597.47,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-09T00:00:28.056Z",
- "lastRun": "2026-12-09T00:00:28.056Z",
+ "lastRun": "2026-12-09T00:01:59.977Z",
  "count": 20
 }
