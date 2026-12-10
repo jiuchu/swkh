@@ -2,11 +2,11 @@
  "ok": true,
  "show": "十万狂花入梦来",
  "board": "7日畅销榜",
- "asof": "2026-12-10",
+ "asof": "2026-12-11",
  "latest": {
-  "date": "2026-12-10",
-  "hm": "23:56",
-  "iso": "2026-12-10 23:56 +08",
+  "date": "2026-12-11",
+  "hm": "00:00",
+  "iso": "2026-12-11 00:00 +08",
   "weekRank": 5,
   "weekValue": 3597.67,
   "yearRank": null,
@@ -220,7 +220,7 @@
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 4,
-  "value": 4824,
+  "value": 4819,
   "rows": [
    {
     "rank": 1,
@@ -244,7 +244,7 @@
     "rank": 4,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 4824
+    "value": 4819
    },
    {
     "rank": 5,
@@ -262,7 +262,7 @@
     "rank": 7,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 3932
+    "value": 3933
    },
    {
     "rank": 8,
@@ -274,13 +274,13 @@
     "rank": 9,
     "title": "冬城猎凶",
     "showId": "fbce5730cdd944c08536",
-    "value": 3151
+    "value": 3152
    },
    {
     "rank": 10,
     "title": "大明风华 TV版",
     "showId": "3d167d3aefbfbd1f11ef",
-    "value": 2993
+    "value": 2992
    },
    {
     "rank": 11,
@@ -298,7 +298,7 @@
     "rank": 13,
     "title": "悬案",
     "showId": "acbefaed57994c07b881",
-    "value": 2650
+    "value": 2649
    },
    {
     "rank": 14,
@@ -310,7 +310,7 @@
     "rank": 15,
     "title": "无可替代",
     "showId": "cecc549f56364534bebf",
-    "value": 2577
+    "value": 2576
    },
    {
     "rank": 16,
@@ -343,17 +343,9 @@
     "value": 2345
    }
   ],
-  "lastRun": "2026-12-10T15:56:59.355Z"
+  "lastRun": "2026-12-10T16:00:28.236Z"
  },
  "samples": [
-  {
-   "date": "2026-11-21",
-   "hm": "03:14",
-   "weekRank": 3,
-   "weekValue": 3699.84,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-21",
    "hm": "03:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3597.67,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-11",
+   "hm": "00:00",
+   "weekRank": 5,
+   "weekValue": 3597.67,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-10T15:56:59.355Z",
- "lastRun": "2026-12-10T15:56:59.355Z",
+ "lastRun": "2026-12-10T16:00:28.236Z",
  "count": 20
 }
