@@ -5,8 +5,8 @@
  "asof": "2026-12-10",
  "latest": {
   "date": "2026-12-10",
-  "hm": "09:27",
-  "iso": "2026-12-10 09:27 +08",
+  "hm": "09:30",
+  "iso": "2026-12-10 09:30 +08",
   "weekRank": 5,
   "weekValue": 3594.22,
   "yearRank": null,
@@ -220,7 +220,7 @@
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 4,
-  "value": 5072,
+  "value": 5070,
   "rows": [
    {
     "rank": 1,
@@ -244,7 +244,7 @@
     "rank": 4,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 5072
+    "value": 5070
    },
    {
     "rank": 5,
@@ -343,17 +343,9 @@
     "value": 2320
    }
   ],
-  "lastRun": "2026-12-10T01:27:12.693Z"
+  "lastRun": "2026-12-10T01:30:26.499Z"
  },
  "samples": [
-  {
-   "date": "2026-11-20",
-   "hm": "13:00",
-   "weekRank": 3,
-   "weekValue": 3686.07,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-20",
    "hm": "13:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3594.22,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-10",
+   "hm": "09:30",
+   "weekRank": 5,
+   "weekValue": 3594.22,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-10T01:27:12.693Z",
- "lastRun": "2026-12-10T01:27:12.693Z",
+ "lastRun": "2026-12-10T01:30:26.499Z",
  "count": 20
 }
