@@ -5,10 +5,10 @@
  "asof": "2026-12-10",
  "latest": {
   "date": "2026-12-10",
-  "hm": "07:30",
-  "iso": "2026-12-10 07:30 +08",
+  "hm": "08:00",
+  "iso": "2026-12-10 08:00 +08",
   "weekRank": 5,
-  "weekValue": 3593.03,
+  "weekValue": 3593.15,
   "yearRank": null,
   "yearValue": null
  },
@@ -16,47 +16,47 @@
   {
    "rank": 1,
    "title": "疾风劲草",
-   "value": 4003.92
+   "value": 4003.95
   },
   {
    "rank": 2,
    "title": "不为人知的故事",
-   "value": 3647.77
+   "value": 3648.11
   },
   {
    "rank": 3,
    "title": "谷雨",
-   "value": 3643.06
+   "value": 3643.48
   },
   {
    "rank": 4,
    "title": "嫁金钗",
-   "value": 3627.54
+   "value": 3627.51
   },
   {
    "rank": 5,
    "title": "十万狂花入梦来",
-   "value": 3593.03
+   "value": 3593.15
   },
   {
    "rank": 6,
    "title": "无声的回响",
-   "value": 3591.19
+   "value": 3591.21
   },
   {
    "rank": 7,
    "title": "早春晴朗",
-   "value": 3581.26
+   "value": 3581.13
   },
   {
    "rank": 8,
    "title": "九门",
-   "value": 3575.53
+   "value": 3575.52
   },
   {
    "rank": 9,
    "title": "难哄",
-   "value": 3570.37
+   "value": 3570.38
   },
   {
    "rank": 10,
@@ -66,7 +66,7 @@
   {
    "rank": 11,
    "title": "长安二十四计",
-   "value": 3569.54
+   "value": 3569.55
   },
   {
    "rank": 12,
@@ -76,42 +76,42 @@
   {
    "rank": 13,
    "title": "山河月明",
-   "value": 3564.81
+   "value": 3564.82
   },
   {
    "rank": 14,
    "title": "第五名发家",
-   "value": 3562.93
+   "value": 3562.94
   },
   {
    "rank": 15,
    "title": "月鳞绮纪",
-   "value": 3560.39
+   "value": 3560.42
   },
   {
    "rank": 16,
    "title": "沉香如屑·沉香重华",
-   "value": 3559.39
+   "value": 3559.4
   },
   {
    "rank": 17,
    "title": "乡村爱情18",
-   "value": 3553.79
+   "value": 3553.8
   },
   {
    "rank": 18,
+   "title": "藏海传",
+   "value": 3553.64
+  },
+  {
+   "rank": 19,
    "title": "当我飞奔向你",
    "value": 3553.62
   },
   {
-   "rank": 19,
-   "title": "藏海传",
-   "value": 3553.61
-  },
-  {
    "rank": 20,
    "title": "以法之名",
-   "value": 3550.04
+   "value": 3550.09
   }
  ],
  "topYear": [
@@ -148,7 +148,7 @@
   {
    "rank": 7,
    "title": "谷雨",
-   "value": 3797.35
+   "value": 3797.42
   },
   {
    "rank": 8,
@@ -220,13 +220,13 @@
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 4,
-  "value": 5082,
+  "value": 5081,
   "rows": [
    {
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 8150
+    "value": 8149
    },
    {
     "rank": 2,
@@ -238,25 +238,25 @@
     "rank": 3,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 5493
+    "value": 5494
    },
    {
     "rank": 4,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 5082
+    "value": 5081
    },
    {
     "rank": 5,
     "title": "嫁金钗",
     "showId": "bcaa87c7834c46f99e7b",
-    "value": 4705
+    "value": 4704
    },
    {
     "rank": 6,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 4099
+    "value": 4097
    },
    {
     "rank": 7,
@@ -298,7 +298,7 @@
     "rank": 13,
     "title": "悬案",
     "showId": "acbefaed57994c07b881",
-    "value": 2649
+    "value": 2659
    },
    {
     "rank": 14,
@@ -316,7 +316,7 @@
     "rank": 16,
     "title": "无可替代",
     "showId": "cecc549f56364534bebf",
-    "value": 2620
+    "value": 2619
    },
    {
     "rank": 17,
@@ -343,17 +343,9 @@
     "value": 2316
    }
   ],
-  "lastRun": "2026-12-09T23:30:26.785Z"
+  "lastRun": "2026-12-10T00:00:30.323Z"
  },
  "samples": [
-  {
-   "date": "2026-11-20",
-   "hm": "11:06",
-   "weekRank": 3,
-   "weekValue": 3679.61,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-20",
    "hm": "11:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3593.03,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-10",
+   "hm": "08:00",
+   "weekRank": 5,
+   "weekValue": 3593.15,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-09T23:30:26.785Z",
- "lastRun": "2026-12-09T23:30:26.785Z",
+ "fetchedAt": "2026-12-10T00:00:30.323Z",
+ "lastRun": "2026-12-10T00:00:30.323Z",
  "count": 20
 }
