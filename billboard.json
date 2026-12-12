@@ -5,8 +5,8 @@
  "asof": "2026-12-13",
  "latest": {
   "date": "2026-12-13",
-  "hm": "00:00",
-  "iso": "2026-12-13 00:00 +08",
+  "hm": "00:02",
+  "iso": "2026-12-13 00:02 +08",
   "weekRank": 6,
   "weekValue": 3597.35,
   "yearRank": null,
@@ -220,13 +220,13 @@
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 6,
-  "value": 4440,
+  "value": 4438,
   "rows": [
    {
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 7848
+    "value": 7846
    },
    {
     "rank": 2,
@@ -256,7 +256,7 @@
     "rank": 6,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 4440
+    "value": 4438
    },
    {
     "rank": 7,
@@ -268,7 +268,7 @@
     "rank": 8,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 3604
+    "value": 3602
    },
    {
     "rank": 9,
@@ -280,7 +280,7 @@
     "rank": 10,
     "title": "冬城猎凶",
     "showId": "fbce5730cdd944c08536",
-    "value": 3055
+    "value": 3054
    },
    {
     "rank": 11,
@@ -328,7 +328,7 @@
     "rank": 18,
     "title": "无可替代",
     "showId": "cecc549f56364534bebf",
-    "value": 2577
+    "value": 2578
    },
    {
     "rank": 19,
@@ -343,17 +343,9 @@
     "value": 2356
    }
   ],
-  "lastRun": "2026-12-12T16:00:31.213Z"
+  "lastRun": "2026-12-12T16:02:12.104Z"
  },
  "samples": [
-  {
-   "date": "2026-11-23",
-   "hm": "01:00",
-   "weekRank": 3,
-   "weekValue": 3637.22,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-23",
    "hm": "01:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3597.35,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-13",
+   "hm": "00:02",
+   "weekRank": 6,
+   "weekValue": 3597.35,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-12T16:00:31.213Z",
- "lastRun": "2026-12-12T16:00:31.213Z",
+ "lastRun": "2026-12-12T16:02:12.104Z",
  "count": 20
 }
