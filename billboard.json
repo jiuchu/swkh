@@ -5,8 +5,8 @@
  "asof": "2026-12-13",
  "latest": {
   "date": "2026-12-13",
-  "hm": "14:22",
-  "iso": "2026-12-13 14:22 +08",
+  "hm": "14:30",
+  "iso": "2026-12-13 14:30 +08",
   "weekRank": 6,
   "weekValue": 3585.47,
   "yearRank": null,
@@ -232,7 +232,7 @@
     "rank": 2,
     "title": "火场追凶",
     "showId": "acfcaa27b7134fe1892a",
-    "value": 6553
+    "value": 6570
    },
    {
     "rank": 3,
@@ -244,7 +244,7 @@
     "rank": 4,
     "title": "不为人知的故事",
     "showId": "aaffbeaeb4aa4a5795a0",
-    "value": 5156
+    "value": 5159
    },
    {
     "rank": 5,
@@ -286,13 +286,13 @@
     "rank": 11,
     "title": "九门",
     "showId": "dafb6cc804ca4fedb40b",
-    "value": 2995
+    "value": 2997
    },
    {
     "rank": 12,
     "title": "大明风华 TV版",
     "showId": "3d167d3aefbfbd1f11ef",
-    "value": 2928
+    "value": 2929
    },
    {
     "rank": 13,
@@ -334,26 +334,18 @@
     "rank": 19,
     "title": "入青云",
     "showId": "eebf9d35cee944709b30",
-    "value": 2478
+    "value": 2480
    },
    {
     "rank": 20,
     "title": "少帅",
     "showId": "2a6634cea23d11e5b692",
-    "value": 2369
+    "value": 2371
    }
   ],
-  "lastRun": "2026-12-13T06:22:25.697Z"
+  "lastRun": "2026-12-13T06:30:34.915Z"
  },
  "samples": [
-  {
-   "date": "2026-11-23",
-   "hm": "14:00",
-   "weekRank": 3,
-   "weekValue": 3643.87,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-23",
    "hm": "14:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3585.47,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-13",
+   "hm": "14:30",
+   "weekRank": 6,
+   "weekValue": 3585.47,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-13T06:22:25.697Z",
- "lastRun": "2026-12-13T06:22:25.697Z",
+ "lastRun": "2026-12-13T06:30:34.915Z",
  "count": 20
 }
