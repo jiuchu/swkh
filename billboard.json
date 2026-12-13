@@ -5,10 +5,10 @@
  "asof": "2026-12-14",
  "latest": {
   "date": "2026-12-14",
-  "hm": "06:30",
-  "iso": "2026-12-14 06:30 +08",
+  "hm": "07:00",
+  "iso": "2026-12-14 07:00 +08",
   "weekRank": 6,
-  "weekValue": 3584.14,
+  "weekValue": 3584.08,
   "yearRank": null,
   "yearValue": null
  },
@@ -16,7 +16,7 @@
   {
    "rank": 1,
    "title": "疾风劲草",
-   "value": 3961.31
+   "value": 3961.66
   },
   {
    "rank": 2,
@@ -26,47 +26,47 @@
   {
    "rank": 3,
    "title": "谷雨",
-   "value": 3614.56
+   "value": 3614.43
   },
   {
    "rank": 4,
    "title": "不为人知的故事",
-   "value": 3613.36
+   "value": 3613.27
   },
   {
    "rank": 5,
    "title": "嫁金钗",
-   "value": 3612.12
+   "value": 3612.07
   },
   {
    "rank": 6,
    "title": "十万狂花入梦来",
-   "value": 3584.14
+   "value": 3584.08
   },
   {
    "rank": 7,
    "title": "早春晴朗",
-   "value": 3583.26
+   "value": 3583.25
   },
   {
    "rank": 8,
    "title": "无声的回响",
-   "value": 3578.95
+   "value": 3578.92
   },
   {
    "rank": 9,
    "title": "九门",
-   "value": 3578.31
+   "value": 3578.3
   },
   {
    "rank": 10,
    "title": "难哄",
-   "value": 3569.72
+   "value": 3569.73
   },
   {
    "rank": 11,
    "title": "冬城猎凶",
-   "value": 3569.17
+   "value": 3569.18
   },
   {
    "rank": 12,
@@ -76,32 +76,32 @@
   {
    "rank": 13,
    "title": "无可替代",
-   "value": 3562.56
+   "value": 3562.57
   },
   {
    "rank": 14,
    "title": "沉香如屑·沉香重华",
-   "value": 3561.12
+   "value": 3561.16
   },
   {
    "rank": 15,
    "title": "山河月明",
-   "value": 3559.8
+   "value": 3559.81
   },
   {
    "rank": 16,
    "title": "第五名发家",
-   "value": 3559.34
+   "value": 3559.37
   },
   {
    "rank": 17,
    "title": "月鳞绮纪",
-   "value": 3557.34
+   "value": 3557.38
   },
   {
    "rank": 18,
    "title": "藏海传",
-   "value": 3553.97
+   "value": 3553.98
   },
   {
    "rank": 19,
@@ -118,7 +118,7 @@
   {
    "rank": 1,
    "title": "嫁金钗",
-   "value": 5241.72
+   "value": 5241.74
   },
   {
    "rank": 2,
@@ -143,7 +143,7 @@
   {
    "rank": 6,
    "title": "谷雨",
-   "value": 3828.62
+   "value": 3828.65
   },
   {
    "rank": 7,
@@ -153,7 +153,7 @@
   {
    "rank": 8,
    "title": "翘楚",
-   "value": 3675.24
+   "value": 3675.25
   },
   {
    "rank": 9,
@@ -188,7 +188,7 @@
   {
    "rank": 15,
    "title": "千香",
-   "value": 2973.91
+   "value": 2973.92
   },
   {
    "rank": 16,
@@ -226,7 +226,7 @@
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 7560
+    "value": 7558
    },
    {
     "rank": 2,
@@ -238,7 +238,7 @@
     "rank": 3,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 5213
+    "value": 5210
    },
    {
     "rank": 4,
@@ -250,7 +250,7 @@
     "rank": 5,
     "title": "嫁金钗",
     "showId": "bcaa87c7834c46f99e7b",
-    "value": 4702
+    "value": 4700
    },
    {
     "rank": 6,
@@ -262,7 +262,7 @@
     "rank": 7,
     "title": "早春晴朗",
     "showId": "ffefaad54c434973b4d6",
-    "value": 3966
+    "value": 3965
    },
    {
     "rank": 8,
@@ -304,7 +304,7 @@
     "rank": 14,
     "title": "以法之名",
     "showId": "cbff0b0703e54d659628",
-    "value": 2807
+    "value": 2806
    },
    {
     "rank": 15,
@@ -334,7 +334,7 @@
     "rank": 19,
     "title": "入青云",
     "showId": "eebf9d35cee944709b30",
-    "value": 2534
+    "value": 2535
    },
    {
     "rank": 20,
@@ -343,17 +343,9 @@
     "value": 2394
    }
   ],
-  "lastRun": "2026-12-13T22:30:31.596Z"
+  "lastRun": "2026-12-13T23:00:28.830Z"
  },
  "samples": [
-  {
-   "date": "2026-11-24",
-   "hm": "06:30",
-   "weekRank": 3,
-   "weekValue": 3632.71,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-24",
    "hm": "07:00",
@@ -8345,9 +8337,17 @@
    "weekValue": 3584.14,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-14",
+   "hm": "07:00",
+   "weekRank": 6,
+   "weekValue": 3584.08,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-13T22:30:31.596Z",
- "lastRun": "2026-12-13T22:30:31.596Z",
+ "fetchedAt": "2026-12-13T23:00:28.830Z",
+ "lastRun": "2026-12-13T23:00:28.830Z",
  "count": 20
 }
