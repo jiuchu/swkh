@@ -5,8 +5,8 @@
  "asof": "2026-12-13",
  "latest": {
   "date": "2026-12-13",
-  "hm": "08:00",
-  "iso": "2026-12-13 08:00 +08",
+  "hm": "08:30",
+  "iso": "2026-12-13 08:30 +08",
   "weekRank": 6,
   "weekValue": 3590.54,
   "yearRank": null,
@@ -220,85 +220,85 @@
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 6,
-  "value": 4432,
+  "value": 4430,
   "rows": [
    {
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 7835
+    "value": 7829
    },
    {
     "rank": 2,
     "title": "火场追凶",
     "showId": "acfcaa27b7134fe1892a",
-    "value": 6199
+    "value": 6201
    },
    {
     "rank": 3,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 5220
+    "value": 5218
    },
    {
     "rank": 4,
     "title": "不为人知的故事",
     "showId": "aaffbeaeb4aa4a5795a0",
-    "value": 5169
+    "value": 5166
    },
    {
     "rank": 5,
     "title": "嫁金钗",
     "showId": "bcaa87c7834c46f99e7b",
-    "value": 4646
+    "value": 4647
    },
    {
     "rank": 6,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 4432
+    "value": 4430
    },
    {
     "rank": 7,
     "title": "早春晴朗",
     "showId": "ffefaad54c434973b4d6",
-    "value": 3933
+    "value": 3928
    },
    {
     "rank": 8,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 3588
+    "value": 3587
    },
    {
     "rank": 9,
     "title": "知否知否应是绿肥红瘦 TV版",
     "showId": "66efbfbd65efbfbd3919",
-    "value": 3228
+    "value": 3230
    },
    {
     "rank": 10,
     "title": "冬城猎凶",
     "showId": "fbce5730cdd944c08536",
-    "value": 3044
+    "value": 3041
    },
    {
     "rank": 11,
     "title": "大明风华 TV版",
     "showId": "3d167d3aefbfbd1f11ef",
-    "value": 2934
+    "value": 2933
    },
    {
     "rank": 12,
     "title": "九门",
     "showId": "dafb6cc804ca4fedb40b",
-    "value": 2919
+    "value": 2918
    },
    {
     "rank": 13,
     "title": "以法之名",
     "showId": "cbff0b0703e54d659628",
-    "value": 2797
+    "value": 2796
    },
    {
     "rank": 14,
@@ -310,31 +310,31 @@
     "rank": 15,
     "title": "悬案",
     "showId": "acbefaed57994c07b881",
-    "value": 2670
+    "value": 2669
    },
    {
     "rank": 16,
     "title": "大明王朝1566",
     "showId": "cbff9f40962411de83b1",
-    "value": 2607
+    "value": 2605
    },
    {
     "rank": 17,
     "title": "难哄",
     "showId": "aefa5bc564b44f50ae4d",
-    "value": 2595
+    "value": 2599
    },
    {
     "rank": 18,
     "title": "无可替代",
     "showId": "cecc549f56364534bebf",
-    "value": 2587
+    "value": 2586
    },
    {
     "rank": 19,
     "title": "入青云",
     "showId": "eebf9d35cee944709b30",
-    "value": 2453
+    "value": 2454
    },
    {
     "rank": 20,
@@ -343,17 +343,9 @@
     "value": 2363
    }
   ],
-  "lastRun": "2026-12-13T00:00:28.110Z"
+  "lastRun": "2026-12-13T00:30:27.998Z"
  },
  "samples": [
-  {
-   "date": "2026-11-23",
-   "hm": "08:00",
-   "weekRank": 3,
-   "weekValue": 3637.14,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-23",
    "hm": "08:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3590.54,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-13",
+   "hm": "08:30",
+   "weekRank": 6,
+   "weekValue": 3590.54,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-13T00:00:28.110Z",
- "lastRun": "2026-12-13T00:00:28.110Z",
+ "lastRun": "2026-12-13T00:30:27.998Z",
  "count": 20
 }
