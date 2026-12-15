@@ -5,10 +5,10 @@
  "asof": "2026-12-16",
  "latest": {
   "date": "2026-12-16",
-  "hm": "06:00",
-  "iso": "2026-12-16 06:00 +08",
+  "hm": "06:30",
+  "iso": "2026-12-16 06:30 +08",
   "weekRank": 6,
-  "weekValue": 3580.95,
+  "weekValue": 3580.98,
   "yearRank": null,
   "yearValue": null
  },
@@ -16,7 +16,7 @@
   {
    "rank": 1,
    "title": "疾风劲草",
-   "value": 3853.96
+   "value": 3854.19
   },
   {
    "rank": 2,
@@ -31,37 +31,37 @@
   {
    "rank": 4,
    "title": "嫁金钗",
-   "value": 3602.49
+   "value": 3602.58
   },
   {
    "rank": 5,
    "title": "不为人知的故事",
-   "value": 3600.93
+   "value": 3600.86
   },
   {
    "rank": 6,
    "title": "十万狂花入梦来",
-   "value": 3580.95
+   "value": 3580.98
   },
   {
    "rank": 7,
    "title": "九门",
-   "value": 3580.24
+   "value": 3580.23
   },
   {
    "rank": 8,
    "title": "无声的回响",
-   "value": 3579.35
+   "value": 3579.33
   },
   {
    "rank": 9,
    "title": "早春晴朗",
-   "value": 3576.68
+   "value": 3576.67
   },
   {
    "rank": 10,
    "title": "难哄",
-   "value": 3570.11
+   "value": 3570.12
   },
   {
    "rank": 11,
@@ -81,17 +81,17 @@
   {
    "rank": 14,
    "title": "沉香如屑·沉香重华",
-   "value": 3558.86
+   "value": 3558.87
   },
   {
    "rank": 15,
    "title": "月鳞绮纪",
-   "value": 3555.87
+   "value": 3555.94
   },
   {
    "rank": 16,
    "title": "第五名发家",
-   "value": 3553.29
+   "value": 3553.37
   },
   {
    "rank": 17,
@@ -101,17 +101,17 @@
   {
    "rank": 18,
    "title": "藏海传",
-   "value": 3550.66
+   "value": 3550.68
   },
   {
    "rank": 19,
    "title": "当我飞奔向你",
-   "value": 3544.56
+   "value": 3544.58
   },
   {
    "rank": 20,
    "title": "乡村爱情18",
-   "value": 3538.98
+   "value": 3538.99
   }
  ],
  "topYear": [
@@ -143,7 +143,7 @@
   {
    "rank": 6,
    "title": "谷雨",
-   "value": 3849.59
+   "value": 3849.61
   },
   {
    "rank": 7,
@@ -213,20 +213,20 @@
   {
    "rank": 20,
    "title": "入青云",
-   "value": 2764.19
+   "value": 2764.2
   }
  ],
  "youkuHeat": {
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 6,
-  "value": 4071,
+  "value": 4070,
   "rows": [
    {
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 7032
+    "value": 7030
    },
    {
     "rank": 2,
@@ -250,19 +250,19 @@
     "rank": 5,
     "title": "嫁金钗",
     "showId": "bcaa87c7834c46f99e7b",
-    "value": 4500
+    "value": 4498
    },
    {
     "rank": 6,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 4071
+    "value": 4070
    },
    {
     "rank": 7,
     "title": "早春晴朗",
     "showId": "ffefaad54c434973b4d6",
-    "value": 3881
+    "value": 3883
    },
    {
     "rank": 8,
@@ -274,25 +274,25 @@
     "rank": 9,
     "title": "知否知否应是绿肥红瘦 TV版",
     "showId": "66efbfbd65efbfbd3919",
-    "value": 3160
+    "value": 3159
    },
    {
     "rank": 10,
     "title": "冬城猎凶",
     "showId": "fbce5730cdd944c08536",
-    "value": 2934
+    "value": 2937
    },
    {
     "rank": 11,
     "title": "九门",
     "showId": "dafb6cc804ca4fedb40b",
-    "value": 2894
+    "value": 2893
    },
    {
     "rank": 12,
     "title": "西游记",
     "showId": "cbffe9d2962411de83b1",
-    "value": 2858
+    "value": 2852
    },
    {
     "rank": 13,
@@ -340,20 +340,12 @@
     "rank": 20,
     "title": "雪迷宫",
     "showId": "bdbe747d851b436299af",
-    "value": 2336
+    "value": 2335
    }
   ],
-  "lastRun": "2026-12-15T22:00:36.366Z"
+  "lastRun": "2026-12-15T22:30:35.365Z"
  },
  "samples": [
-  {
-   "date": "2026-11-26",
-   "hm": "05:00",
-   "weekRank": 3,
-   "weekValue": 3628,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-26",
    "hm": "05:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3580.95,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-16",
+   "hm": "06:30",
+   "weekRank": 6,
+   "weekValue": 3580.98,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-15T22:00:36.366Z",
- "lastRun": "2026-12-15T22:00:36.366Z",
+ "fetchedAt": "2026-12-15T22:30:35.365Z",
+ "lastRun": "2026-12-15T22:30:35.365Z",
  "count": 20
 }
