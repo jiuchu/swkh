@@ -5,8 +5,8 @@
  "asof": "2026-12-15",
  "latest": {
   "date": "2026-12-15",
-  "hm": "15:55",
-  "iso": "2026-12-15 15:55 +08",
+  "hm": "16:00",
+  "iso": "2026-12-15 16:00 +08",
   "weekRank": 6,
   "weekValue": 3583.84,
   "yearRank": null,
@@ -232,7 +232,7 @@
     "rank": 2,
     "title": "火场追凶",
     "showId": "acfcaa27b7134fe1892a",
-    "value": 6592
+    "value": 6589
    },
    {
     "rank": 3,
@@ -244,7 +244,7 @@
     "rank": 4,
     "title": "不为人知的故事",
     "showId": "aaffbeaeb4aa4a5795a0",
-    "value": 5075
+    "value": 5074
    },
    {
     "rank": 5,
@@ -280,7 +280,7 @@
     "rank": 10,
     "title": "九门",
     "showId": "dafb6cc804ca4fedb40b",
-    "value": 2983
+    "value": 2981
    },
    {
     "rank": 11,
@@ -292,7 +292,7 @@
     "rank": 12,
     "title": "西游记",
     "showId": "cbffe9d2962411de83b1",
-    "value": 2898
+    "value": 2896
    },
    {
     "rank": 13,
@@ -334,26 +334,18 @@
     "rank": 19,
     "title": "入青云",
     "showId": "eebf9d35cee944709b30",
-    "value": 2509
+    "value": 2507
    },
    {
     "rank": 20,
     "title": "雪迷宫",
     "showId": "bdbe747d851b436299af",
-    "value": 2396
+    "value": 2395
    }
   ],
-  "lastRun": "2026-12-15T07:55:27.935Z"
+  "lastRun": "2026-12-15T08:00:28.506Z"
  },
  "samples": [
-  {
-   "date": "2026-11-25",
-   "hm": "15:00",
-   "weekRank": 3,
-   "weekValue": 3631.39,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-25",
    "hm": "15:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3583.84,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-15",
+   "hm": "16:00",
+   "weekRank": 6,
+   "weekValue": 3583.84,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-15T07:55:27.935Z",
- "lastRun": "2026-12-15T07:55:27.935Z",
+ "lastRun": "2026-12-15T08:00:28.506Z",
  "count": 20
 }
