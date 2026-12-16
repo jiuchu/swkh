@@ -5,10 +5,10 @@
  "asof": "2026-12-17",
  "latest": {
   "date": "2026-12-17",
-  "hm": "05:30",
-  "iso": "2026-12-17 05:30 +08",
+  "hm": "06:00",
+  "iso": "2026-12-17 06:00 +08",
   "weekRank": 6,
-  "weekValue": 3584.31,
+  "weekValue": 3584.32,
   "yearRank": null,
   "yearValue": null
  },
@@ -16,7 +16,7 @@
   {
    "rank": 1,
    "title": "疾风劲草",
-   "value": 3804.04
+   "value": 3804.17
   },
   {
    "rank": 2,
@@ -26,22 +26,22 @@
   {
    "rank": 3,
    "title": "谷雨",
-   "value": 3604.76
+   "value": 3604.73
   },
   {
    "rank": 4,
    "title": "嫁金钗",
-   "value": 3603.3
+   "value": 3603.27
   },
   {
    "rank": 5,
    "title": "不为人知的故事",
-   "value": 3600.27
+   "value": 3600.24
   },
   {
    "rank": 6,
    "title": "十万狂花入梦来",
-   "value": 3584.31
+   "value": 3584.32
   },
   {
    "rank": 7,
@@ -51,12 +51,12 @@
   {
    "rank": 8,
    "title": "无声的回响",
-   "value": 3579.66
+   "value": 3579.64
   },
   {
    "rank": 9,
    "title": "早春晴朗",
-   "value": 3579.36
+   "value": 3579.32
   },
   {
    "rank": 10,
@@ -76,7 +76,7 @@
   {
    "rank": 13,
    "title": "无可替代",
-   "value": 3559.15
+   "value": 3559.19
   },
   {
    "rank": 14,
@@ -118,7 +118,7 @@
   {
    "rank": 1,
    "title": "嫁金钗",
-   "value": 5247.75
+   "value": 5247.76
   },
   {
    "rank": 2,
@@ -220,13 +220,13 @@
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 6,
-  "value": 3884,
+  "value": 3883,
   "rows": [
    {
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 6854
+    "value": 6853
    },
    {
     "rank": 2,
@@ -256,7 +256,7 @@
     "rank": 6,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 3884
+    "value": 3883
    },
    {
     "rank": 7,
@@ -340,20 +340,12 @@
     "rank": 20,
     "title": "雪迷宫",
     "showId": "bdbe747d851b436299af",
-    "value": 2345
+    "value": 2344
    }
   ],
-  "lastRun": "2026-12-16T21:30:28.810Z"
+  "lastRun": "2026-12-16T22:00:27.494Z"
  },
  "samples": [
-  {
-   "date": "2026-11-27",
-   "hm": "04:00",
-   "weekRank": 3,
-   "weekValue": 3629.28,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-27",
    "hm": "04:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3584.31,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-17",
+   "hm": "06:00",
+   "weekRank": 6,
+   "weekValue": 3584.32,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-16T21:00:30.691Z",
- "lastRun": "2026-12-16T21:30:28.810Z",
+ "fetchedAt": "2026-12-16T22:00:27.494Z",
+ "lastRun": "2026-12-16T22:00:27.494Z",
  "count": 20
 }
