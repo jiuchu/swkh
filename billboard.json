@@ -5,8 +5,8 @@
  "asof": "2026-12-17",
  "latest": {
   "date": "2026-12-17",
-  "hm": "05:00",
-  "iso": "2026-12-17 05:00 +08",
+  "hm": "05:30",
+  "iso": "2026-12-17 05:30 +08",
   "weekRank": 6,
   "weekValue": 3584.31,
   "yearRank": null,
@@ -16,7 +16,7 @@
   {
    "rank": 1,
    "title": "疾风劲草",
-   "value": 3803.91
+   "value": 3804.04
   },
   {
    "rank": 2,
@@ -26,17 +26,17 @@
   {
    "rank": 3,
    "title": "谷雨",
-   "value": 3604.8
+   "value": 3604.76
   },
   {
    "rank": 4,
    "title": "嫁金钗",
-   "value": 3603.35
+   "value": 3603.3
   },
   {
    "rank": 5,
    "title": "不为人知的故事",
-   "value": 3600.29
+   "value": 3600.27
   },
   {
    "rank": 6,
@@ -51,17 +51,17 @@
   {
    "rank": 8,
    "title": "无声的回响",
-   "value": 3579.65
+   "value": 3579.66
   },
   {
    "rank": 9,
    "title": "早春晴朗",
-   "value": 3579.38
+   "value": 3579.36
   },
   {
    "rank": 10,
    "title": "难哄",
-   "value": 3570.22
+   "value": 3570.23
   },
   {
    "rank": 11,
@@ -71,22 +71,22 @@
   {
    "rank": 12,
    "title": "冬城猎凶",
-   "value": 3567.56
+   "value": 3567.57
   },
   {
    "rank": 13,
    "title": "无可替代",
-   "value": 3559.14
+   "value": 3559.15
   },
   {
    "rank": 14,
    "title": "沉香如屑·沉香重华",
-   "value": 3559.08
+   "value": 3559.09
   },
   {
    "rank": 15,
    "title": "月鳞绮纪",
-   "value": 3554.99
+   "value": 3555
   },
   {
    "rank": 16,
@@ -101,17 +101,17 @@
   {
    "rank": 18,
    "title": "藏海传",
-   "value": 3548.36
+   "value": 3548.37
   },
   {
    "rank": 19,
    "title": "山河月明",
-   "value": 3547.82
+   "value": 3547.83
   },
   {
    "rank": 20,
    "title": "当我飞奔向你",
-   "value": 3543.31
+   "value": 3543.33
   }
  ],
  "topYear": [
@@ -143,7 +143,7 @@
   {
    "rank": 6,
    "title": "谷雨",
-   "value": 3854.91
+   "value": 3854.92
   },
   {
    "rank": 7,
@@ -220,13 +220,13 @@
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 6,
-  "value": 3885,
+  "value": 3884,
   "rows": [
    {
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 6855
+    "value": 6854
    },
    {
     "rank": 2,
@@ -244,7 +244,7 @@
     "rank": 4,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 4828
+    "value": 4827
    },
    {
     "rank": 5,
@@ -256,19 +256,19 @@
     "rank": 6,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 3885
+    "value": 3884
    },
    {
     "rank": 7,
     "title": "早春晴朗",
     "showId": "ffefaad54c434973b4d6",
-    "value": 3784
+    "value": 3786
    },
    {
     "rank": 8,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 3145
+    "value": 3144
    },
    {
     "rank": 9,
@@ -280,13 +280,13 @@
     "rank": 10,
     "title": "冬城猎凶",
     "showId": "fbce5730cdd944c08536",
-    "value": 2918
+    "value": 2915
    },
    {
     "rank": 11,
     "title": "九门",
     "showId": "dafb6cc804ca4fedb40b",
-    "value": 2757
+    "value": 2756
    },
    {
     "rank": 12,
@@ -328,32 +328,24 @@
     "rank": 18,
     "title": "无可替代",
     "showId": "cecc549f56364534bebf",
-    "value": 2453
+    "value": 2452
    },
    {
     "rank": 19,
     "title": "入青云",
     "showId": "eebf9d35cee944709b30",
-    "value": 2377
+    "value": 2376
    },
    {
     "rank": 20,
     "title": "雪迷宫",
     "showId": "bdbe747d851b436299af",
-    "value": 2348
+    "value": 2345
    }
   ],
-  "lastRun": "2026-12-16T21:00:30.691Z"
+  "lastRun": "2026-12-16T21:30:28.810Z"
  },
  "samples": [
-  {
-   "date": "2026-11-27",
-   "hm": "03:30",
-   "weekRank": 3,
-   "weekValue": 3629.11,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-27",
    "hm": "04:00",
@@ -8345,9 +8337,17 @@
    "weekValue": 3584.31,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-17",
+   "hm": "05:30",
+   "weekRank": 6,
+   "weekValue": 3584.31,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-16T21:00:30.691Z",
- "lastRun": "2026-12-16T21:00:30.691Z",
+ "lastRun": "2026-12-16T21:30:28.810Z",
  "count": 20
 }
