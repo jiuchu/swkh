@@ -5,8 +5,8 @@
  "asof": "2026-12-17",
  "latest": {
   "date": "2026-12-17",
-  "hm": "06:45",
-  "iso": "2026-12-17 06:45 +08",
+  "hm": "07:00",
+  "iso": "2026-12-17 07:00 +08",
   "weekRank": 6,
   "weekValue": 3584.33,
   "yearRank": null,
@@ -16,7 +16,7 @@
   {
    "rank": 1,
    "title": "疾风劲草",
-   "value": 3804.62
+   "value": 3804.77
   },
   {
    "rank": 2,
@@ -26,17 +26,17 @@
   {
    "rank": 3,
    "title": "谷雨",
-   "value": 3604.69
+   "value": 3604.66
   },
   {
    "rank": 4,
    "title": "嫁金钗",
-   "value": 3603.19
+   "value": 3603.17
   },
   {
    "rank": 5,
    "title": "不为人知的故事",
-   "value": 3600.18
+   "value": 3600.16
   },
   {
    "rank": 6,
@@ -56,7 +56,7 @@
   {
    "rank": 9,
    "title": "早春晴朗",
-   "value": 3579.3
+   "value": 3579.28
   },
   {
    "rank": 10,
@@ -66,17 +66,17 @@
   {
    "rank": 11,
    "title": "长安二十四计",
-   "value": 3567.65
+   "value": 3567.66
   },
   {
    "rank": 12,
    "title": "冬城猎凶",
-   "value": 3567.57
+   "value": 3567.58
   },
   {
    "rank": 13,
    "title": "无可替代",
-   "value": 3559.2
+   "value": 3559.21
   },
   {
    "rank": 14,
@@ -86,7 +86,7 @@
   {
    "rank": 15,
    "title": "月鳞绮纪",
-   "value": 3555.06
+   "value": 3555.08
   },
   {
    "rank": 16,
@@ -96,7 +96,7 @@
   {
    "rank": 17,
    "title": "第五名发家",
-   "value": 3549.41
+   "value": 3549.44
   },
   {
    "rank": 18,
@@ -106,7 +106,7 @@
   {
    "rank": 19,
    "title": "山河月明",
-   "value": 3548.03
+   "value": 3547.96
   },
   {
    "rank": 20,
@@ -153,7 +153,7 @@
   {
    "rank": 8,
    "title": "长安二十四计",
-   "value": 3502.95
+   "value": 3502.96
   },
   {
    "rank": 9,
@@ -226,7 +226,7 @@
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 6852
+    "value": 6853
    },
    {
     "rank": 2,
@@ -310,7 +310,7 @@
     "rank": 15,
     "title": "大明风华 TV版",
     "showId": "3d167d3aefbfbd1f11ef",
-    "value": 2630
+    "value": 2629
    },
    {
     "rank": 16,
@@ -340,20 +340,12 @@
     "rank": 20,
     "title": "雪迷宫",
     "showId": "bdbe747d851b436299af",
-    "value": 2351
+    "value": 2355
    }
   ],
-  "lastRun": "2026-12-16T22:45:06.152Z"
+  "lastRun": "2026-12-16T23:00:30.936Z"
  },
  "samples": [
-  {
-   "date": "2026-11-27",
-   "hm": "05:30",
-   "weekRank": 3,
-   "weekValue": 3629.69,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-27",
    "hm": "06:00",
@@ -8345,9 +8337,17 @@
    "weekValue": 3584.33,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-17",
+   "hm": "07:00",
+   "weekRank": 6,
+   "weekValue": 3584.33,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-16T22:45:06.152Z",
- "lastRun": "2026-12-16T22:45:06.152Z",
+ "lastRun": "2026-12-16T23:00:30.936Z",
  "count": 20
 }
