@@ -5,10 +5,10 @@
  "asof": "2026-12-18",
  "latest": {
   "date": "2026-12-18",
-  "hm": "06:30",
-  "iso": "2026-12-18 06:30 +08",
+  "hm": "07:00",
+  "iso": "2026-12-18 07:00 +08",
   "weekRank": 9,
-  "weekValue": 3576.6,
+  "weekValue": 3576.59,
   "yearRank": null,
   "yearValue": null
  },
@@ -16,27 +16,27 @@
   {
    "rank": 1,
    "title": "疾风劲草",
-   "value": 3771.23
+   "value": 3770.96
   },
   {
    "rank": 2,
    "title": "火场追凶",
-   "value": 3620.77
+   "value": 3620.83
   },
   {
    "rank": 3,
    "title": "谷雨",
-   "value": 3598.86
+   "value": 3598.79
   },
   {
    "rank": 4,
    "title": "嫁金钗",
-   "value": 3596.1
+   "value": 3596.15
   },
   {
    "rank": 5,
    "title": "不为人知的故事",
-   "value": 3592.25
+   "value": 3592.2
   },
   {
    "rank": 6,
@@ -46,17 +46,17 @@
   {
    "rank": 7,
    "title": "早春晴朗",
-   "value": 3582.02
+   "value": 3582.01
   },
   {
    "rank": 8,
    "title": "九门",
-   "value": 3580.01
+   "value": 3580.02
   },
   {
    "rank": 9,
    "title": "十万狂花入梦来",
-   "value": 3576.6
+   "value": 3576.59
   },
   {
    "rank": 10,
@@ -66,7 +66,7 @@
   {
    "rank": 11,
    "title": "难哄",
-   "value": 3570.45
+   "value": 3570.46
   },
   {
    "rank": 12,
@@ -81,32 +81,32 @@
   {
    "rank": 14,
    "title": "沉香如屑·沉香重华",
-   "value": 3559.01
+   "value": 3559.03
   },
   {
    "rank": 15,
    "title": "无可替代",
-   "value": 3557.75
+   "value": 3557.7
   },
   {
    "rank": 16,
    "title": "月鳞绮纪",
-   "value": 3551.01
+   "value": 3551.02
   },
   {
    "rank": 17,
    "title": "藏海传",
-   "value": 3545.23
+   "value": 3545.25
   },
   {
    "rank": 18,
    "title": "第五名发家",
-   "value": 3544.68
+   "value": 3544.69
   },
   {
    "rank": 19,
    "title": "山河月明",
-   "value": 3544.34
+   "value": 3544.42
   },
   {
    "rank": 20,
@@ -220,37 +220,37 @@
   "board": "电视剧热度榜",
   "showId": "adcf514e1f7b412a91e3",
   "rank": 8,
-  "value": 3752,
+  "value": 3751,
   "rows": [
    {
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 6698
+    "value": 6697
    },
    {
     "rank": 2,
     "title": "火场追凶",
     "showId": "acfcaa27b7134fe1892a",
-    "value": 6074
+    "value": 6073
    },
    {
     "rank": 3,
     "title": "隐瞒之事",
     "showId": "fafb66defee043a3b9a5",
-    "value": 5006
+    "value": 5010
    },
    {
     "rank": 4,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 4737
+    "value": 4736
    },
    {
     "rank": 5,
     "title": "不为人知的故事",
     "showId": "aaffbeaeb4aa4a5795a0",
-    "value": 4609
+    "value": 4608
    },
    {
     "rank": 6,
@@ -262,19 +262,19 @@
     "rank": 7,
     "title": "早春晴朗",
     "showId": "ffefaad54c434973b4d6",
-    "value": 3767
+    "value": 3766
    },
    {
     "rank": 8,
     "title": "十万狂花入梦来",
     "showId": "adcf514e1f7b412a91e3",
-    "value": 3752
+    "value": 3751
    },
    {
     "rank": 9,
     "title": "知否知否应是绿肥红瘦 TV版",
     "showId": "66efbfbd65efbfbd3919",
-    "value": 3070
+    "value": 3069
    },
    {
     "rank": 10,
@@ -292,7 +292,7 @@
     "rank": 12,
     "title": "九门",
     "showId": "dafb6cc804ca4fedb40b",
-    "value": 2756
+    "value": 2755
    },
    {
     "rank": 13,
@@ -322,7 +322,7 @@
     "rank": 17,
     "title": "大明风华 TV版",
     "showId": "3d167d3aefbfbd1f11ef",
-    "value": 2527
+    "value": 2526
    },
    {
     "rank": 18,
@@ -343,17 +343,9 @@
     "value": 2379
    }
   ],
-  "lastRun": "2026-12-17T22:30:55.133Z"
+  "lastRun": "2026-12-17T23:00:40.032Z"
  },
  "samples": [
-  {
-   "date": "2026-11-28",
-   "hm": "06:00",
-   "weekRank": 3,
-   "weekValue": 3626.99,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-28",
    "hm": "06:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3576.6,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-18",
+   "hm": "07:00",
+   "weekRank": 9,
+   "weekValue": 3576.59,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-17T21:07:45.073Z",
- "lastRun": "2026-12-17T22:30:55.133Z",
+ "fetchedAt": "2026-12-17T23:00:40.032Z",
+ "lastRun": "2026-12-17T23:00:40.032Z",
  "count": 20
 }
