@@ -5,8 +5,8 @@
  "asof": "2026-12-18",
  "latest": {
   "date": "2026-12-18",
-  "hm": "06:00",
-  "iso": "2026-12-18 06:00 +08",
+  "hm": "06:30",
+  "iso": "2026-12-18 06:30 +08",
   "weekRank": 9,
   "weekValue": 3576.6,
   "yearRank": null,
@@ -16,27 +16,27 @@
   {
    "rank": 1,
    "title": "疾风劲草",
-   "value": 3771.4
+   "value": 3771.23
   },
   {
    "rank": 2,
    "title": "火场追凶",
-   "value": 3620.75
+   "value": 3620.77
   },
   {
    "rank": 3,
    "title": "谷雨",
-   "value": 3598.9
+   "value": 3598.86
   },
   {
    "rank": 4,
    "title": "嫁金钗",
-   "value": 3596.05
+   "value": 3596.1
   },
   {
    "rank": 5,
    "title": "不为人知的故事",
-   "value": 3592.27
+   "value": 3592.25
   },
   {
    "rank": 6,
@@ -46,7 +46,7 @@
   {
    "rank": 7,
    "title": "早春晴朗",
-   "value": 3582.05
+   "value": 3582.02
   },
   {
    "rank": 8,
@@ -76,7 +76,7 @@
   {
    "rank": 13,
    "title": "长安二十四计",
-   "value": 3566.73
+   "value": 3566.74
   },
   {
    "rank": 14,
@@ -86,27 +86,27 @@
   {
    "rank": 15,
    "title": "无可替代",
-   "value": 3557.7
+   "value": 3557.75
   },
   {
    "rank": 16,
    "title": "月鳞绮纪",
-   "value": 3551
+   "value": 3551.01
   },
   {
    "rank": 17,
    "title": "藏海传",
-   "value": 3545.22
+   "value": 3545.23
   },
   {
    "rank": 18,
    "title": "第五名发家",
-   "value": 3544.67
+   "value": 3544.68
   },
   {
    "rank": 19,
    "title": "山河月明",
-   "value": 3544.33
+   "value": 3544.34
   },
   {
    "rank": 20,
@@ -143,7 +143,7 @@
   {
    "rank": 6,
    "title": "谷雨",
-   "value": 3856.28
+   "value": 3856.29
   },
   {
    "rank": 7,
@@ -232,25 +232,25 @@
     "rank": 2,
     "title": "火场追凶",
     "showId": "acfcaa27b7134fe1892a",
-    "value": 6075
+    "value": 6074
    },
    {
     "rank": 3,
     "title": "隐瞒之事",
     "showId": "fafb66defee043a3b9a5",
-    "value": 5004
+    "value": 5006
    },
    {
     "rank": 4,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 4740
+    "value": 4737
    },
    {
     "rank": 5,
     "title": "不为人知的故事",
     "showId": "aaffbeaeb4aa4a5795a0",
-    "value": 4610
+    "value": 4609
    },
    {
     "rank": 6,
@@ -262,7 +262,7 @@
     "rank": 7,
     "title": "早春晴朗",
     "showId": "ffefaad54c434973b4d6",
-    "value": 3762
+    "value": 3767
    },
    {
     "rank": 8,
@@ -280,13 +280,13 @@
     "rank": 10,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 3036
+    "value": 3035
    },
    {
     "rank": 11,
     "title": "冬城猎凶",
     "showId": "fbce5730cdd944c08536",
-    "value": 2892
+    "value": 2890
    },
    {
     "rank": 12,
@@ -304,13 +304,13 @@
     "rank": 14,
     "title": "以法之名",
     "showId": "cbff0b0703e54d659628",
-    "value": 2615
+    "value": 2614
    },
    {
     "rank": 15,
     "title": "西游记",
     "showId": "cbffe9d2962411de83b1",
-    "value": 2613
+    "value": 2609
    },
    {
     "rank": 16,
@@ -322,19 +322,19 @@
     "rank": 17,
     "title": "大明风华 TV版",
     "showId": "3d167d3aefbfbd1f11ef",
-    "value": 2530
+    "value": 2527
    },
    {
     "rank": 18,
     "title": "大明王朝1566",
     "showId": "cbff9f40962411de83b1",
-    "value": 2514
+    "value": 2513
    },
    {
     "rank": 19,
     "title": "无可替代",
     "showId": "cecc549f56364534bebf",
-    "value": 2448
+    "value": 2449
    },
    {
     "rank": 20,
@@ -343,17 +343,9 @@
     "value": 2379
    }
   ],
-  "lastRun": "2026-12-17T22:00:51.697Z"
+  "lastRun": "2026-12-17T22:30:55.133Z"
  },
  "samples": [
-  {
-   "date": "2026-11-28",
-   "hm": "05:30",
-   "weekRank": 3,
-   "weekValue": 3627.05,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-28",
    "hm": "06:00",
@@ -8345,9 +8337,17 @@
    "weekValue": 3576.6,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-18",
+   "hm": "06:30",
+   "weekRank": 9,
+   "weekValue": 3576.6,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-17T21:07:45.073Z",
- "lastRun": "2026-12-17T22:00:51.697Z",
+ "lastRun": "2026-12-17T22:30:55.133Z",
  "count": 20
 }
