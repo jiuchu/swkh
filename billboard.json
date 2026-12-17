@@ -5,8 +5,8 @@
  "asof": "2026-12-17",
  "latest": {
   "date": "2026-12-17",
-  "hm": "18:28",
-  "iso": "2026-12-17 18:28 +08",
+  "hm": "18:30",
+  "iso": "2026-12-17 18:30 +08",
   "weekRank": 8,
   "weekValue": 3581.88,
   "yearRank": null,
@@ -316,7 +316,7 @@
     "rank": 16,
     "title": "难哄",
     "showId": "aefa5bc564b44f50ae4d",
-    "value": 2569
+    "value": 2576
    },
    {
     "rank": 17,
@@ -343,17 +343,9 @@
     "value": 2396
    }
   ],
-  "lastRun": "2026-12-17T10:28:03.187Z"
+  "lastRun": "2026-12-17T10:30:28.271Z"
  },
  "samples": [
-  {
-   "date": "2026-11-27",
-   "hm": "17:30",
-   "weekRank": 3,
-   "weekValue": 3631.31,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-27",
    "hm": "18:00",
@@ -8345,9 +8337,17 @@
    "weekValue": 3581.88,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-17",
+   "hm": "18:30",
+   "weekRank": 8,
+   "weekValue": 3581.88,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-17T10:28:03.187Z",
- "lastRun": "2026-12-17T10:28:03.187Z",
+ "lastRun": "2026-12-17T10:30:28.271Z",
  "count": 20
 }
