@@ -5,8 +5,8 @@
  "asof": "2026-12-19",
  "latest": {
   "date": "2026-12-19",
-  "hm": "06:24",
-  "iso": "2026-12-19 06:24 +08",
+  "hm": "06:30",
+  "iso": "2026-12-19 06:30 +08",
   "weekRank": 8,
   "weekValue": 3582.75,
   "yearRank": null,
@@ -274,7 +274,7 @@
     "rank": 9,
     "title": "知否知否应是绿肥红瘦 TV版",
     "showId": "66efbfbd65efbfbd3919",
-    "value": 3031
+    "value": 3030
    },
    {
     "rank": 10,
@@ -343,17 +343,9 @@
     "value": 2426
    }
   ],
-  "lastRun": "2026-12-18T22:24:02.256Z"
+  "lastRun": "2026-12-18T22:30:35.301Z"
  },
  "samples": [
-  {
-   "date": "2026-11-29",
-   "hm": "05:30",
-   "weekRank": 4,
-   "weekValue": 3617.57,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-29",
    "hm": "06:00",
@@ -8345,9 +8337,17 @@
    "weekValue": 3582.75,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-19",
+   "hm": "06:30",
+   "weekRank": 8,
+   "weekValue": 3582.75,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-18T22:24:02.256Z",
- "lastRun": "2026-12-18T22:24:02.256Z",
+ "lastRun": "2026-12-18T22:30:35.301Z",
  "count": 20
 }
