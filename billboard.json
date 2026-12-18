@@ -5,8 +5,8 @@
  "asof": "2026-12-19",
  "latest": {
   "date": "2026-12-19",
-  "hm": "02:20",
-  "iso": "2026-12-19 02:20 +08",
+  "hm": "02:30",
+  "iso": "2026-12-19 02:30 +08",
   "weekRank": 8,
   "weekValue": 3582.65,
   "yearRank": null,
@@ -226,13 +226,13 @@
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 6449
+    "value": 6450
    },
    {
     "rank": 2,
     "title": "隐瞒之事",
     "showId": "fafb66defee043a3b9a5",
-    "value": 6303
+    "value": 6304
    },
    {
     "rank": 3,
@@ -244,7 +244,7 @@
     "rank": 4,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 4664
+    "value": 4665
    },
    {
     "rank": 5,
@@ -256,13 +256,13 @@
     "rank": 6,
     "title": "嫁金钗",
     "showId": "bcaa87c7834c46f99e7b",
-    "value": 4238
+    "value": 4239
    },
    {
     "rank": 7,
     "title": "早春晴朗",
     "showId": "ffefaad54c434973b4d6",
-    "value": 3787
+    "value": 3788
    },
    {
     "rank": 8,
@@ -322,7 +322,7 @@
     "rank": 17,
     "title": "大明王朝1566",
     "showId": "cbff9f40962411de83b1",
-    "value": 2491
+    "value": 2492
    },
    {
     "rank": 18,
@@ -343,17 +343,9 @@
     "value": 2425
    }
   ],
-  "lastRun": "2026-12-18T18:20:47.964Z"
+  "lastRun": "2026-12-18T18:30:40.492Z"
  },
  "samples": [
-  {
-   "date": "2026-11-29",
-   "hm": "01:30",
-   "weekRank": 4,
-   "weekValue": 3618.78,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-29",
    "hm": "02:00",
@@ -8345,9 +8337,17 @@
    "weekValue": 3582.65,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-19",
+   "hm": "02:30",
+   "weekRank": 8,
+   "weekValue": 3582.65,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
  "fetchedAt": "2026-12-18T18:20:47.964Z",
- "lastRun": "2026-12-18T18:20:47.964Z",
+ "lastRun": "2026-12-18T18:30:40.492Z",
  "count": 20
 }
