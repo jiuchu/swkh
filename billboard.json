@@ -5,10 +5,10 @@
  "asof": "2026-12-19",
  "latest": {
   "date": "2026-12-19",
-  "hm": "02:30",
-  "iso": "2026-12-19 02:30 +08",
+  "hm": "03:00",
+  "iso": "2026-12-19 03:00 +08",
   "weekRank": 8,
-  "weekValue": 3582.65,
+  "weekValue": 3582.67,
   "yearRank": null,
   "yearValue": null
  },
@@ -16,22 +16,22 @@
   {
    "rank": 1,
    "title": "疾风劲草",
-   "value": 3732.07
+   "value": 3731.79
   },
   {
    "rank": 2,
    "title": "火场追凶",
-   "value": 3606.41
+   "value": 3606.54
   },
   {
    "rank": 3,
    "title": "嫁金钗",
-   "value": 3595.84
+   "value": 3596.09
   },
   {
    "rank": 4,
    "title": "谷雨",
-   "value": 3595.4
+   "value": 3595.22
   },
   {
    "rank": 5,
@@ -41,27 +41,27 @@
   {
    "rank": 6,
    "title": "不为人知的故事",
-   "value": 3590.06
+   "value": 3589.99
   },
   {
    "rank": 7,
    "title": "早春晴朗",
-   "value": 3582.81
+   "value": 3582.83
   },
   {
    "rank": 8,
    "title": "十万狂花入梦来",
-   "value": 3582.65
+   "value": 3582.67
   },
   {
    "rank": 9,
    "title": "无声的回响",
-   "value": 3579.85
+   "value": 3579.84
   },
   {
    "rank": 10,
    "title": "九门",
-   "value": 3576.77
+   "value": 3576.81
   },
   {
    "rank": 11,
@@ -71,7 +71,7 @@
   {
    "rank": 12,
    "title": "冬城猎凶",
-   "value": 3565.69
+   "value": 3565.71
   },
   {
    "rank": 13,
@@ -81,37 +81,37 @@
   {
    "rank": 14,
    "title": "沉香如屑·沉香重华",
-   "value": 3557.89
+   "value": 3557.93
   },
   {
    "rank": 15,
    "title": "无可替代",
-   "value": 3554.83
+   "value": 3554.84
   },
   {
    "rank": 16,
    "title": "月鳞绮纪",
-   "value": 3547.16
+   "value": 3547.21
   },
   {
    "rank": 17,
-   "title": "我叫赵甲第",
-   "value": 3541.94
+   "title": "藏海传",
+   "value": 3541.51
   },
   {
    "rank": 18,
-   "title": "藏海传",
-   "value": 3541.48
+   "title": "我叫赵甲第",
+   "value": 3540.67
   },
   {
    "rank": 19,
    "title": "山河月明",
-   "value": 3539.64
+   "value": 3539.66
   },
   {
    "rank": 20,
    "title": "第五名发家",
-   "value": 3537.84
+   "value": 3537.86
   }
  ],
  "topYear": [
@@ -123,7 +123,7 @@
   {
    "rank": 2,
    "title": "九门",
-   "value": 5167.46
+   "value": 5167.47
   },
   {
    "rank": 3,
@@ -143,7 +143,7 @@
   {
    "rank": 6,
    "title": "谷雨",
-   "value": 3856.93
+   "value": 3856.94
   },
   {
    "rank": 7,
@@ -198,7 +198,7 @@
   {
    "rank": 17,
    "title": "正义女神",
-   "value": 2902.12
+   "value": 2902.13
   },
   {
    "rank": 18,
@@ -213,7 +213,7 @@
   {
    "rank": 20,
    "title": "疾风劲草",
-   "value": 2763.76
+   "value": 2763.78
   }
  ],
  "youkuHeat": {
@@ -226,31 +226,31 @@
     "rank": 1,
     "title": "疾风劲草",
     "showId": "dcaa495078654e40b194",
-    "value": 6450
+    "value": 6451
    },
    {
     "rank": 2,
     "title": "隐瞒之事",
     "showId": "fafb66defee043a3b9a5",
-    "value": 6304
+    "value": 6306
    },
    {
     "rank": 3,
     "title": "火场追凶",
     "showId": "acfcaa27b7134fe1892a",
-    "value": 5853
+    "value": 5852
    },
    {
     "rank": 4,
     "title": "谷雨",
     "showId": "aedc393daa324207acea",
-    "value": 4665
+    "value": 4664
    },
    {
     "rank": 5,
     "title": "不为人知的故事",
     "showId": "aaffbeaeb4aa4a5795a0",
-    "value": 4421
+    "value": 4420
    },
    {
     "rank": 6,
@@ -274,13 +274,13 @@
     "rank": 9,
     "title": "知否知否应是绿肥红瘦 TV版",
     "showId": "66efbfbd65efbfbd3919",
-    "value": 3028
+    "value": 3027
    },
    {
     "rank": 10,
     "title": "无声的回响",
     "showId": "cecdae482cad4e049926",
-    "value": 2948
+    "value": 2951
    },
    {
     "rank": 11,
@@ -292,13 +292,13 @@
     "rank": 12,
     "title": "九门",
     "showId": "dafb6cc804ca4fedb40b",
-    "value": 2765
+    "value": 2766
    },
    {
     "rank": 13,
     "title": "悬案",
     "showId": "acbefaed57994c07b881",
-    "value": 2683
+    "value": 2697
    },
    {
     "rank": 14,
@@ -310,13 +310,13 @@
     "rank": 15,
     "title": "以法之名",
     "showId": "cbff0b0703e54d659628",
-    "value": 2601
+    "value": 2602
    },
    {
     "rank": 16,
     "title": "难哄",
     "showId": "aefa5bc564b44f50ae4d",
-    "value": 2530
+    "value": 2531
    },
    {
     "rank": 17,
@@ -328,32 +328,24 @@
     "rank": 18,
     "title": "无可替代",
     "showId": "cecc549f56364534bebf",
-    "value": 2470
+    "value": 2469
    },
    {
     "rank": 19,
     "title": "大明风华 TV版",
     "showId": "3d167d3aefbfbd1f11ef",
-    "value": 2464
+    "value": 2463
    },
    {
     "rank": 20,
     "title": "入青云",
     "showId": "eebf9d35cee944709b30",
-    "value": 2425
+    "value": 2426
    }
   ],
-  "lastRun": "2026-12-18T18:30:40.492Z"
+  "lastRun": "2026-12-18T19:00:36.617Z"
  },
  "samples": [
-  {
-   "date": "2026-11-29",
-   "hm": "02:00",
-   "weekRank": 4,
-   "weekValue": 3618.5,
-   "yearRank": null,
-   "yearValue": null
-  },
   {
    "date": "2026-11-29",
    "hm": "02:30",
@@ -8345,9 +8337,17 @@
    "weekValue": 3582.65,
    "yearRank": null,
    "yearValue": null
+  },
+  {
+   "date": "2026-12-19",
+   "hm": "03:00",
+   "weekRank": 8,
+   "weekValue": 3582.67,
+   "yearRank": null,
+   "yearValue": null
   }
  ],
- "fetchedAt": "2026-12-18T18:20:47.964Z",
- "lastRun": "2026-12-18T18:30:40.492Z",
+ "fetchedAt": "2026-12-18T19:00:36.617Z",
+ "lastRun": "2026-12-18T19:00:36.617Z",
  "count": 20
 }
